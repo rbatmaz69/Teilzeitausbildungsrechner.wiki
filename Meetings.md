@@ -1,4 +1,4 @@
-# List of Team Meeting of Group Echo
+# List of Team Meetings of Group Echo
 
 [[_TOC_]]
 
