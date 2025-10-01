@@ -6,6 +6,6 @@
 
 ## Planning sessions
 
-* [01.10.2025](01.10.2025)
+* [01.10.2025](Meetings/01.10.2025)
 
 ## Retrospectives
