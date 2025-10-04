@@ -25,28 +25,28 @@ Alle Teammitglieder bringen sich aktiv in die Konzeption, Entwicklung und Weiter
     <img src="uploads/product_owner.jpg" alt="Product Owner" style="width:120px; height:120px; border-radius:50%; object-fit:cover; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
     <h3 style="margin:10px 0 5px 0;">[Refik Bilal Batmaz]</h3>
     <p style="font-weight:bold; color:#3a57e8;">Product Owner</p>
-    <p style="font-size:0.9em;">Verantwortlich für Vision, Backlog und Nutzerperspektive</p>
+    <p style="font-size:0.9em;">Aufgaben</p>
   </div>
 
   <div style="width:200px; text-align:center;">
     <img src="uploads/scrum_master.jpg" alt="Scrum Master" style="width:120px; height:120px; border-radius:50%; object-fit:cover; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
     <h3 style="margin:10px 0 5px 0;">[David Schiefer]</h3>
     <p style="font-weight:bold; color:#3a57e8;">Scrum Master</p>
-    <p style="font-size:0.9em;">Moderation, Prozessbegleitung und Entwicklung</p>
+    <p style="font-size:0.9em;">Aufgaben</p>
   </div>
 
   <div style="width:200px; text-align:center;">
     <img src="uploads/dev1.jpg" alt="Entwickler:in" style="width:120px; height:120px; border-radius:50%; object-fit:cover; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
     <h3 style="margin:10px 0 5px 0;">[Johannes]</h3>
     <p style="font-weight:bold; color:#3a57e8;">Entwickler:in</p>
-    <p style="font-size:0.9em;">Softwareentwicklung, Architektur, Testing</p>
+    <p style="font-size:0.9em;">Aufgaben</p>
   </div>
 
   <div style="width:200px; text-align:center;">
     <img src="uploads/dev2.jpg" alt="Entwickler:in" style="width:120px; height:120px; border-radius:50%; object-fit:cover; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
     <h3 style="margin:10px 0 5px 0;">[Patrick]</h3>
     <p style="font-weight:bold; color:#3a57e8;">Entwickler:in</p>
-    <p style="font-size:0.9em;">Frontend- und Backend-Entwicklung, Integration</p>
+    <p style="font-size:0.9em;">Aufgaben</p>
   </div>
 
 </div>
