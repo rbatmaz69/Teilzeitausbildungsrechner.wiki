@@ -22,7 +22,7 @@ Alle Teammitglieder bringen sich aktiv in die Konzeption, Entwicklung und Weiter
 <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:30px; margin-top:30px;">
 
   <div style="width:200px; text-align:center;">
-    <img src=![IMG_20251004_132514](uploads/5ce1f986c17b140b7c6f59572f31f522/IMG_20251004_132514.jpg) alt="Product Owner" style="width:120px; height:120px; border-radius:50%; object-fit:cover; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
+    <img src="uploads/5ce1f986c17b140b7c6f59572f31f522/IMG_20251004_132514.jpg" alt="Product Owner" style="width:120px; height:120px; border-radius:50%; object-fit:cover; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
     <h3 style="margin:10px 0 5px 0;">[Refik Bilal Batmaz]</h3>
     <p style="font-weight:bold; color:#3a57e8;">Product Owner</p>
     <p style="font-size:0.9em;">Aufgaben</p>
