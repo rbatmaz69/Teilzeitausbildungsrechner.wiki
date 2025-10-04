@@ -68,4 +68,4 @@ Alle Teammitglieder bringen sich aktiv in die Konzeption, Entwicklung und Weiter
 
 <p>📧 <strong>rbatmaz@stud.hs-heilbronn.de</strong></p>
 
-<p style="font-size:0.9em; color:#666;">🕓 Letzte Aktualisierung: <em>{{ "now" | date: "%d.%m.%Y" }}</em></p>
+<p style="font-size:0.9em; color:#666;">🕓 Letzte Aktualisierung: <em>{{ "now" | date: "04.10.25" }}</em></p>
