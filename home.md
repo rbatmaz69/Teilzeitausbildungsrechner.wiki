@@ -1,6 +1,6 @@
 <!-- 🌟 GitLab Wiki Startseite – HTML-Layout -->
 <div style="text-align:center; padding: 30px 0; background: linear-gradient(135deg, #f0f4ff, #e9efff); border-radius: 12px;">
-  <h1 style="font-size:2.2em; margin-bottom:10px;">🏠 Willkommen im Projekt <strong>[Projektname]</strong></h1>
+  <h1 style="font-size:2.2em; margin-bottom:10px;">🏠 Willkommen im Projekt <strong>[Headline Hackers]</strong></h1>
   <p style="font-size:1.1em; color:#444;">Ein gemeinsames Scrum-Projekt zur Entwicklung des <strong>Teilzeitrechners für Auszubildende</strong></p>
 </div>
 
