@@ -1,13 +1,9 @@
 <!--🌟 GitLab Wiki Startseite – HTML-Layout-->
 
-<div>
-
 # :house: Willkommen im Projekt **\[Headline Hackers\]**
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
-</div>
-<div>
 
 :bulb: Über das Projekt
 
@@ -19,9 +15,6 @@ Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszub
 
 Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, iterative Entwicklung und regelmäßige Reviews. Alle Teammitglieder bringen sich aktiv in die Konzeption, Entwicklung und Weiterentwicklung ein.
 
-<div>
-
-<div>
 
 ### \[Refik Bilal Batmaz\]
 
@@ -43,8 +36,7 @@ Entwickler:in
 
 Entwickler:in
 
-</div>
-</div> :open_file_folder: Inhalte im Wiki
+:open_file_folder: Inhalte im Wiki
 
 * :compass: [Projektübersicht](./Projekt%C3%BCbersicht)
 * :date: [Zeitplan & Meilensteine](./Zeitplan)
