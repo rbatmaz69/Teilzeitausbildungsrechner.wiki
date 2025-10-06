@@ -8,43 +8,41 @@ Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszub
 
 ---
 
-### :bulb: Über das Projekt
+## :bulb: Über das Projekt
 
 Unser Projekt **„Teilzeitrechner für Auszubildende“** entwickelt ein digitales Tool, das die Berechnung von Ausbildungszeiten in Teilzeit erleichtert und Betriebe sowie Auszubildende bei der Vertragsgestaltung unterstützt. Das Ziel ist, praxisnahe Unterstützung zu bieten, rechtliche Vorgaben transparent zu machen und die Teilzeitausbildung als gleichwertige Alternative bekannter zu machen.
 
 ---
 
-### :busts_in_silhouette: Das Team
+## :busts_in_silhouette: Das Team
 
 Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, iterative Entwicklung und regelmäßige Reviews. Alle Teammitglieder bringen sich aktiv in die Konzeption, Entwicklung und Weiterentwicklung ein.
 
 ---
 
-### Teammitglieder
-
-## \[Refik Bilal Batmaz\]
+### \[Refik Bilal Batmaz\]
 
 ![IMG_20251004_132514.jpg](uploads/6dd7cb626cb8ed92d8aa7561f1380894/IMG_20251004_132514.jpg){width="205" height="205"}
 
 Product Owner
 
-## \[David Schiefer\]
+### \[David Schiefer\]
 
 Scrum Master
 
-## \[Johannes Keller\]
+### \[[Johannes Keller](@jkeller5)\]
 
 ![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="197" height="241"}
 
 Entwickler:in
 
-## \[Patrick\]
+### \[Patrick\]
 
 Entwickler:in
 
 ---
 
-### :open_file_folder: Inhalte im Wiki
+## :open_file_folder: Inhalte im Wiki
 
 * :compass: [Projektübersicht](./Projekt%C3%BCbersicht)
 * :date: [Zeitplan & Meilensteine](./Zeitplan)
@@ -53,6 +51,10 @@ Entwickler:in
 
 ---
 
-### :mailbox_with_mail: Kontakt
+## :mailbox_with_mail: Kontakt
 
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
+
+:clock4: Letzte Aktualisierung: _{{ "now" | date: "04.10.25" }}_
+
+</div>
