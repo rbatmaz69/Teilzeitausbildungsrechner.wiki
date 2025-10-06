@@ -6,7 +6,7 @@
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
-</div>\---
+</div>\\---
 
 ## :bulb: Über das Projekt
 
@@ -37,6 +37,8 @@ Aufgaben
 
 ### \[David Schiefer\]
 
+![hollowknight-1280-1529623462572_160w.webp](uploads/bd9f61836477ad4806327b69463fcf4a/hollowknight-1280-1529623462572_160w.webp)
+
 Scrum Master
 
 Aufgaben
@@ -48,7 +50,7 @@ Aufgaben
 
 ### \[Johannes Keller\]
 
-![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width=197 height=241}
+![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="197" height="241"}
 
 Entwickler:in
 
@@ -66,7 +68,7 @@ Entwickler:in
 Aufgaben
 
 </div>
-</div>\---
+</div>\\---
 
 ## :open_file_folder: Inhalte im Wiki
 
@@ -82,3 +84,5 @@ Aufgaben
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
 
 :clock4: Letzte Aktualisierung: _{{ "now" | date: "04.10.25" }}_
+
+![hollowknight-1280-1529623462572_160w.webp](uploads/cf2df9f8c654d7a5bb87904f96d778e9/hollowknight-1280-1529623462572_160w.webp)
