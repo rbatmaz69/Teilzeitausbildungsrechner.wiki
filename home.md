@@ -43,6 +43,8 @@ Entwickler:in
 </div>
 </div>\\\\---
 
+---
+
 ## :open_file_folder: Inhalte im Wiki
 
 * :compass: [Projektübersicht](./Projekt%C3%BCbersicht)
