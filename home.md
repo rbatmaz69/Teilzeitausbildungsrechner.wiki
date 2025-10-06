@@ -6,7 +6,7 @@
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
-</div>\\---
+</div>\\\\---
 
 ## :bulb: Über das Projekt
 
@@ -22,11 +22,9 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 
 <div>
 
-![Product Owner](uploads/scrum_master.jpg)
-
 ### \[Refik Bilal Batmaz\]
 
-![IMG_20251004_132514.jpg](uploads/6dd7cb626cb8ed92d8aa7561f1380894/IMG_20251004_132514.jpg){width=205 height=205}
+![IMG_20251004_132514.jpg](uploads/6dd7cb626cb8ed92d8aa7561f1380894/IMG_20251004_132514.jpg){width="205" height="205"}
 
 Product Owner
 
@@ -45,7 +43,7 @@ Entwickler:in
 Entwickler:in
 
 </div>
-</div>\\---
+</div>\\\\---
 
 ## :open_file_folder: Inhalte im Wiki
 
