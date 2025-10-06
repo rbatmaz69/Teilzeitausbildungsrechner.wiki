@@ -6,7 +6,7 @@
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
-</div>\\---
+</div>\\\\---
 
 ## :bulb: Über das Projekt
 
@@ -37,8 +37,6 @@ Aufgaben
 
 ### \[David Schiefer\]
 
-![hollowknight-1280-1529623462572_160w.webp](uploads/bd9f61836477ad4806327b69463fcf4a/hollowknight-1280-1529623462572_160w.webp)
-
 Scrum Master
 
 Aufgaben
@@ -68,7 +66,7 @@ Entwickler:in
 Aufgaben
 
 </div>
-</div>\\---
+</div>\\\\---
 
 ## :open_file_folder: Inhalte im Wiki
 
