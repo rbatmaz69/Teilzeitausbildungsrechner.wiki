@@ -6,7 +6,7 @@
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
----
+</div>\\\\---
 
 ## :bulb: Über das Projekt
 
@@ -18,7 +18,9 @@ Unser Projekt **„Teilzeitrechner für Auszubildende“** entwickelt ein digita
 
 Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, iterative Entwicklung und regelmäßige Reviews. Alle Teammitglieder bringen sich aktiv in die Konzeption, Entwicklung und Weiterentwicklung ein.
 
----
+<div>
+
+<div>
 
 ### \[Refik Bilal Batmaz\]
 
@@ -30,17 +32,18 @@ Product Owner
 
 Scrum Master
 
-### \[[Johannes Keller](@jkeller5)\]
+### \[Johannes Keller\]
 
 ![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="197" height="241"}
 
 Entwickler:in
 
-### \[Patrick Lange\]
+### \[Patrick\]
 
 Entwickler:in
 
----
+</div>
+</div>\\\\---
 
 ## :open_file_folder: Inhalte im Wiki
 
@@ -56,5 +59,3 @@ Entwickler:in
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
 
 :clock4: Letzte Aktualisierung: _{{ "now" | date: "04.10.25" }}_
-
-</div>
