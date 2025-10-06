@@ -9,10 +9,9 @@ Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszub
 </div>
 <div>
 
+:bulb: Über das Projekt
 
- :bulb: Über das Projekt
-
-</div>Unser Projekt **„Teilzeitrechner für Auszubildende“** entwickelt ein digitales Tool, das die Berechnung von Ausbildungszeiten in Teilzeit erleichtert und Betriebe sowie Auszubildende bei der Vertragsgestaltung unterstützt. Das Ziel ist, praxisnahe Unterstützung zu bieten, rechtliche Vorgaben transparent zu machen und die Teilzeitausbildung als gleichwertige Alternative bekannter zu machen.
+</div>Unser Projekt \*\*„Teilzeitrechner für Auszubildende“\*\* entwickelt ein digitales Tool, das die Berechnung von Ausbildungszeiten in Teilzeit erleichtert und Betriebe sowie Auszubildende bei der Vertragsgestaltung unterstützt. Das Ziel ist, praxisnahe Unterstützung zu bieten, rechtliche Vorgaben transparent zu machen und die Teilzeitausbildung als gleichwertige Alternative bekannter zu machen.
 
 ---
 
@@ -45,7 +44,7 @@ Entwickler:in
 Entwickler:in
 
 </div>
-</div>## :open_file_folder: Inhalte im Wiki
+</div> :open_file_folder: Inhalte im Wiki
 
 * :compass: [Projektübersicht](./Projekt%C3%BCbersicht)
 * :date: [Zeitplan & Meilensteine](./Zeitplan)
