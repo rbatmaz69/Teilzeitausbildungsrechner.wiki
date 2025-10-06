@@ -40,9 +40,6 @@ Entwickler:in
 
 Entwickler:in
 
-</div>
-</div>\\\\---
-
 ---
 
 ## :open_file_folder: Inhalte im Wiki
