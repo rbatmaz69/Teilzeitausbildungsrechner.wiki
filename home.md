@@ -6,9 +6,7 @@
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
-</div>\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\---
-
-## :bulb: Über das Projekt
+</div>## :bulb: Über das Projekt
 
 Unser Projekt **„Teilzeitrechner für Auszubildende“** entwickelt ein digitales Tool, das die Berechnung von Ausbildungszeiten in Teilzeit erleichtert und Betriebe sowie Auszubildende bei der Vertragsgestaltung unterstützt. Das Ziel ist, praxisnahe Unterstützung zu bieten, rechtliche Vorgaben transparent zu machen und die Teilzeitausbildung als gleichwertige Alternative bekannter zu machen.
 
@@ -32,7 +30,7 @@ Product Owner
 
 Scrum Master
 
-### \[[Johannes Keller](@jkeller5)\]
+### \[Johannes Keller\]
 
 ![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="197" height="241"}
 
@@ -43,7 +41,7 @@ Entwickler:in
 Entwickler:in
 
 </div>
-</div>\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\---
+</div>
 
 ## :open_file_folder: Inhalte im Wiki
 
