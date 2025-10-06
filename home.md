@@ -6,7 +6,7 @@ Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszub
 
 ---
 
-:bulb: Über das Projekt
+## :bulb: Über das Projekt
 
 Unser Projekt „Teilzeitrechner für Auszubildende“ entwickelt ein digitales Tool, das die Berechnung von Ausbildungszeiten in Teilzeit erleichtert und Betriebe sowie Auszubildende bei der Vertragsgestaltung unterstützt. Das Ziel ist, praxisnahe Unterstützung zu bieten, rechtliche Vorgaben transparent zu machen und die Teilzeitausbildung als gleichwertige Alternative bekannter zu machen.
 
@@ -16,6 +16,9 @@ Unser Projekt „Teilzeitrechner für Auszubildende“ entwickelt ein digitales 
 
 Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, iterative Entwicklung und regelmäßige Reviews. Alle Teammitglieder bringen sich aktiv in die Konzeption, Entwicklung und Weiterentwicklung ein.
 
+---
+
+## Teammitglieder
 
 ### \[Refik Bilal Batmaz\]
 
