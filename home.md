@@ -18,9 +18,7 @@ Unser Projekt **„Teilzeitrechner für Auszubildende“** entwickelt ein digita
 
 Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, iterative Entwicklung und regelmäßige Reviews. Alle Teammitglieder bringen sich aktiv in die Konzeption, Entwicklung und Weiterentwicklung ein.
 
-<div>
-
-<div>
+---
 
 ### \[Refik Bilal Batmaz\]
 
