@@ -6,7 +6,7 @@
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
-</div>\\\\---
+</div>\\\\\\\\---
 
 ## :bulb: Über das Projekt
 
@@ -43,7 +43,7 @@ Entwickler:in
 Entwickler:in
 
 </div>
-</div>\\\\---
+</div>\\\\\\\\---
 
 ## :open_file_folder: Inhalte im Wiki
 
@@ -58,4 +58,4 @@ Entwickler:in
 
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
 
-:clock4: Letzte Aktualisierung: _{{ "now" | date: "04.10.25" }}_
+:clock4: Letzte Aktualisierung: _{{ "now" | date: "06.10.25" }}_
