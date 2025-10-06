@@ -6,7 +6,7 @@
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
-</div>\\\\---
+</div>\\---
 
 ## :bulb: Über das Projekt
 
@@ -26,25 +26,13 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 
 ### \[Refik Bilal Batmaz\]
 
+![IMG_20251004_132514.jpg](uploads/6dd7cb626cb8ed92d8aa7561f1380894/IMG_20251004_132514.jpg){width=205 height=205}
+
 Product Owner
-
-Aufgaben
-
-</div>
-<div>
-
-![Scrum Master](uploads/scrum_master.jpg)
 
 ### \[David Schiefer\]
 
 Scrum Master
-
-Aufgaben
-
-</div>
-<div>
-
-![Entwickler:in](uploads/dev1.jpg)
 
 ### \[Johannes Keller\]
 
@@ -52,21 +40,12 @@ Aufgaben
 
 Entwickler:in
 
-Aufgaben
-
-</div>
-<div>
-
-![Entwickler:in](uploads/dev2.jpg)
-
 ### \[Patrick\]
 
 Entwickler:in
 
-Aufgaben
-
 </div>
-</div>\\\\---
+</div>\\---
 
 ## :open_file_folder: Inhalte im Wiki
 
@@ -82,5 +61,3 @@ Aufgaben
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
 
 :clock4: Letzte Aktualisierung: _{{ "now" | date: "04.10.25" }}_
-
-![hollowknight-1280-1529623462572_160w.webp](uploads/cf2df9f8c654d7a5bb87904f96d778e9/hollowknight-1280-1529623462572_160w.webp)
