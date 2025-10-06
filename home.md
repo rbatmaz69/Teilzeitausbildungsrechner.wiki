@@ -20,22 +20,15 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 
 ---
 
-## Teammitglieder
-
-
-### \[Refik Bilal Batmaz\]
+### \[[Refik Bilal Batmaz](@rbatmaz)\]
 
 ![IMG_20251004_132514.jpg](uploads/6dd7cb626cb8ed92d8aa7561f1380894/IMG_20251004_132514.jpg){width="205" height="205"}
 
 Product Owner
 
-
-
-### \[David Schiefer\]
+### \[[David Schiefer](@dschiefer)\]
 
 Scrum Master
-
-
 
 ### \[Johannes Keller\]
 
@@ -43,9 +36,7 @@ Scrum Master
 
 Entwickler:in
 
-
-
-### \[Patrick\]
+### \[[Patrick Lange](@palange)\]
 
 Entwickler:in
 
@@ -63,3 +54,7 @@ Entwickler:in
 ## :mailbox_with_mail: Kontakt
 
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
+
+:clock4: Letzte Aktualisierung: _{{ "now" | date: "04.10.25" }}_
+
+</div>
