@@ -36,7 +36,7 @@ Scrum Master
 
 Entwickler:in
 
-### \[Patrick\]
+### \[Patrick Lange\]
 
 Entwickler:in
 
