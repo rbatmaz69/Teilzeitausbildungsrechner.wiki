@@ -28,6 +28,8 @@ Product Owner
 
 ### \[David Schiefer\]
 
+![ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png](uploads/1cf3fd978b744a84ba05bcd3d1939027/ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png){width=197 height=263}
+
 Scrum Master
 
 ### \[Johannes Keller\]
@@ -38,7 +40,7 @@ Entwickler:in
 
 ### \[Patrick Lange\]
 
-![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width=198 height=196}
+![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="198" height="196"}
 
 Entwickler:in
 
