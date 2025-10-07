@@ -38,6 +38,8 @@ Entwickler:in
 
 ### \[Patrick Lange\]
 
+![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width=198 height=196}
+
 Entwickler:in
 
 ---
