@@ -1,4 +1,4 @@
-### Auswahl an Technologien:
+## Auswahl an Technologien:
 
 - PHP
 - Python
@@ -6,7 +6,7 @@
 - Java
 - C
 
-### Entscheidungsmatrix – Vergleich geeigneter Programmiersprachen für die Berechnungslogik
+### Entscheidung – Vergleich geeigneter Programmiersprachen für die Berechnungslogik
 
 **Bewertete Kriterien:**\
 Zukunftssicherheit, Community-Support, Bekanntheit/Nutzungsgrad, aktueller Entwicklungsstatus, Einfachheit/Wartbarkeit, Integration mit Docker, Performance
