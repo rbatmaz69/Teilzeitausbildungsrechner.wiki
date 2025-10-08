@@ -20,25 +20,25 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 
 ## Teammitglieder
 
-### \[Refik Bilal Batmaz\]
+### [Refik Bilal Batmaz](@rbatmaz)
 
 ![IMG_20251004_132514-Photoroom.png](uploads/4c98813f5b84ade72320fa22485200ad/IMG_20251004_132514-Photoroom.png){width="198" height="198"}
 
 Product Owner
 
-### \[David Schiefer\]
+### [David Schiefer](@dschiefer)
 
 ![ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png](uploads/1cf3fd978b744a84ba05bcd3d1939027/ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png){width=197 height=263}
 
 Scrum Master
 
-### \[Johannes Keller\]
+### [Johannes Keller](@jkeller5)
 
 ![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="197" height="241"}
 
 Entwickler:in
 
-### \[Patrick Lange\]
+### [Patrick Lange](@palange)
 
 ![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="198" height="196"}
 
