@@ -25,7 +25,7 @@ Zukunftssicherheit, Community-Support, Bekanntheit/Nutzungsgrad, aktueller Entwi
 
 ---
 
-### Fazit
+## Fazit
 
 Nach der gemeinsamen Bewertung der möglichen Programmiersprachen und Technologien ergibt sich ein deutliches Bild hinsichtlich ihrer Eignung für unser Projekt.\
 Dabei wurden insbesondere die Kriterien **Zukunftssicherheit**, **Community-Support**, **Bekanntheit**, **Entwicklungsstatus**, **Einfachheit/Wartbarkeit**, **Integration mit Docker** und **Performance** betrachtet.
