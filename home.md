@@ -48,9 +48,9 @@ Entwickler:in
 
 :open_file_folder: Inhalte im Wiki
 
-* :compass: [Projektübersicht](./Projekt%C3%BCbersicht)
+* :compass: [Projektübersicht](./Projektübersicht)
 * :date: [Zeitplan & Meilensteine](./Zeitplan)
-* :gear: [Technische Dokumentation](./Technik)
+* :gear: [Technische Dokumentation](./Technologie Auswahl)
 * :bookmark_tabs: [Sprint-Meetings & Retrospektiven](./Meetings)
 
 ---
