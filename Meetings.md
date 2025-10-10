@@ -7,6 +7,9 @@
 ## Planning sessions
 
 * [01.10.2025](Meetings/01.10.2025)
+* [06.10.2025](Meetings/02.10.2025)
 * [06.10.2025](Meetings/06.10.2025)
+* [06.10.2025](Meetings/08.10.2025)
+* [06.10.2025](Meetings/09.10.2025)
 
 ## Retrospectives
