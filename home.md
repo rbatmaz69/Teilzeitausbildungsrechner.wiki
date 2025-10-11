@@ -1,6 +1,6 @@
 <!--🌟 GitLab Wiki Startseite – HTML-Layout-->
 
-# :house: Willkommen im Projekt **\[Headline Hackers\]**
+# :house: Willkommen im Projekt **(Headline Hackers)**
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 
@@ -20,25 +20,25 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 
 ## Teammitglieder
 
-### [Refik Bilal Batmaz](@rbatmaz)
+### Refik Bilal Batmaz
 
 ![IMG_20251004_132514-Photoroom.png](uploads/4c98813f5b84ade72320fa22485200ad/IMG_20251004_132514-Photoroom.png){width="198" height="198"}
 
 Product Owner
 
-### [David Schiefer](@dschiefer)
+### David Schiefer
 
-![ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png](uploads/1cf3fd978b744a84ba05bcd3d1939027/ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png){width=197 height=263}
+![ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png](uploads/1cf3fd978b744a84ba05bcd3d1939027/ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png){width="197" height="263"}
 
 Scrum Master
 
-### [Johannes Keller](@jkeller5)
+### Johannes Keller
 
 ![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="197" height="241"}
 
 Entwickler:in
 
-### [Patrick Lange](@palange)
+### Patrick Lange
 
 ![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="198" height="196"}
 
@@ -48,9 +48,9 @@ Entwickler:in
 
 :open_file_folder: Inhalte im Wiki
 
-* :compass: [Projektübersicht](./Projektübersicht)
+* :compass: [Projektübersicht](./Projekt%C3%BCbersicht)
 * :date: [Zeitplan & Meilensteine](./Zeitplan)
-* :gear: [Technische Dokumentation](./Technologie Auswahl)
+* :gear: [Technische Dokumentation](./Technologie%20Auswahl)
 * :bookmark_tabs: [Sprint-Meetings & Retrospektiven](./Meetings)
 
 ---
@@ -59,4 +59,4 @@ Entwickler:in
 
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
 
-:clock4: Letzte Aktualisierung: _{{ "now" | date: "06.10.25" }}_
+:clock4: Letzte Aktualisierung: _{{ "now" | date: "11.10.25" }}_
