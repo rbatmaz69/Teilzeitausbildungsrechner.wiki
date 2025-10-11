@@ -89,7 +89,7 @@ Regelmäßige Meetings gewährleisten Transparenz und Fortschritt:
 ## :link: Verweise
 
 - [:art: Mockups](./Mockups)
-- [:gear: Technische Dokumentation](./Technik)
+- [:gear: Technische Dokumentation](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/wikis/Technologie-Auswahl)
 - [:bookmark_tabs: Sprint-Meetings & Retrospektiven](./Meetings)
 - [:house: Zur Startseite](./home)
 
