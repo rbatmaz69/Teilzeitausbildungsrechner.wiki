@@ -1,10 +1,10 @@
 ## Auswahl an Technologien:
 
-- PHP
-- Python
-- Ruby
-- Java
-- C
+- PHP 🐘
+- Python 🐍
+- Ruby 💎
+- Java ☕️
+- C 🧩
 
 ### Entscheidung – Vergleich geeigneter Programmiersprachen für die Berechnungslogik
 
