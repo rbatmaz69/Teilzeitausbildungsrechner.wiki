@@ -92,7 +92,9 @@ Regelmäßige Meetings gewährleisten Transparenz und Fortschritt:
 - [:gear: Technische Dokumentation](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/wikis/Technologie-Auswahl)
 - [:bookmark_tabs: Sprint-Meetings & Retrospektiven](./Meetings)
 - [:house: Zur Startseite](./home)
+- [👥 Personas](./Personas)
+
 
 ---
 
-> :clock4: _Letzte Aktualisierung:_ {{ "now" | date: "11.10.2025" }}
+> :clock4: _Letzte Aktualisierung:_ {{ "now" | date: "13.10.2025" }}
