@@ -1,8 +1,19 @@
 <!--🌟 GitLab Wiki Startseite – HTML-Layout-->
 
+<table>
+<tr>
+<td>
+
 # :house: Willkommen im Projekt **(Headline Hackers)**
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
+</td>
+<td>
+
+![Projektlogo](uploads/82d9549d880ae12719ec2ae92cc9b4c7/Screenshot_2025-10-13-10-33-46-656_com_imgupscaler.ai_v1_Fast__2K-fotor-20251014143434.png){width="80" height="80"}
+</td>
+</tr>
+</table>
 
 ---
 
@@ -59,4 +70,4 @@ Entwickler:in
 
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
 
-:clock4: Letzte Aktualisierung: _{{ "now" | date: "11.10.25" }}_
+:clock4: Letzte Aktualisierung: _{{ "now" | date: "14.10.25" }}_
