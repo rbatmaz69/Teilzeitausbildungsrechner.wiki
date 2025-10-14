@@ -10,7 +10,7 @@ Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszub
 </td>
 <td>
 
-![Projektlogo](uploads/82d9549d880ae12719ec2ae92cc9b4c7/Screenshot_2025-10-13-10-33-46-656_com_imgupscaler.ai_v1_Fast__2K-fotor-20251014143434.png){width="80" height="80"}
+![Projektlogo](uploads/82d9549d880ae12719ec2ae92cc9b4c7/Screenshot_2025-10-13-10-33-46-656_com_imgupscaler.ai_v1_Fast__2K-fotor-20251014143434.png){width=100 height=100}
 </td>
 </tr>
 </table>
