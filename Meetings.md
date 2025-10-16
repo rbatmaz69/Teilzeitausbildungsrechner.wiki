@@ -14,3 +14,8 @@
 * [13.10.2025](Meetings/13.10.2025)
 
 ## Retrospectives
+
+## Präsentationsbesprechung/Präsentationsvorbereitung
+
+* [13.10.2025](Meetings/13.10.2025)
+* [15.10.2025](Meetings/15.10.2025)
