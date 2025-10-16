@@ -41,9 +41,9 @@ Lisa hat Sprachbarrieren und arbeitet an ihrer Selbstständigkeit in der Ausbild
 
 ---
 
-## :man: Mark Müller
+## :man: Mark Schmidt
 
-![Screenshot 2025-10-13 at 17-04-10 Black and White Simple User Persona Brainstorm – Brainstorming.png](uploads/043f84d7b402b89a4d7bdf3822760a95/Screenshot_2025-10-13_at_17-04-10_Black_and_White_Simple_User_Persona_Brainstorm___Brainstorming.png)
+![image.png](uploads/664822e0888e3aad8474721dc1f4a41a/image.png){width=804 height=454}
 
 **Alter:** 32\
 **Beruf:** Lagerarbeiter\
