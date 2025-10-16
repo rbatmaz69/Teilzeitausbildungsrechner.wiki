@@ -44,3 +44,11 @@ Hier zeigen wir die UI-Mockups unseres **Teilzeitrechners** in Desktop- und Mobi
 </div>
 
 </div>
+
+## 🔗 Mockups ansehen
+
+<p align="center">
+  <a href="https://words-tempo-83608280.figma.site/" target="_blank" style="font-size:18px; text-decoration:none; color:#0366d6; font-weight:bold;">
+    👉 Hier klicken, um die Mockups in Figma anzusehen
+  </a>
+</p>
