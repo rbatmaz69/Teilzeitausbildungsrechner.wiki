@@ -1,6 +1,5 @@
 # List of Team Meetings of Group Echo
 
-[[_TOC_]]
 
 ## Daily Meetings
 
