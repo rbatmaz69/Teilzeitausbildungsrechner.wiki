@@ -1,8 +1,5 @@
 # List of Sprin 1 Meetings of Group Echo
 
-
-## Daily Meetings
-
 ## Planning Meetings
 
 * [01.10.2025](Meetings/Sprint-1-Meetings/Planning-Meetings/01.10.2025)
