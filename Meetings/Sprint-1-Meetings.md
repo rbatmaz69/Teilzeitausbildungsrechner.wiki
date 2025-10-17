@@ -3,7 +3,7 @@
 
 ## Daily Meetings
 
-## Planning sessions
+## Planning Meetings
 
 * [01.10.2025](Meetings/Sprint-1-Meetings/Planning-Meetings/01.10.2025)
 * [02.10.2025](Meetings/Sprint-1-Meetings/Planning-Meetings/02.10.2025)
