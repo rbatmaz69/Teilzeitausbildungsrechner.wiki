@@ -24,7 +24,7 @@ Hier zeigen wir die UI-Mockups unseres **Teilzeitrechners** in Desktop- und Mobi
 
 ---
 
-## :iphone: Mobile-Version
+## :iphone: Mobile-Version (Iphone 16 Pro Max)
 
 #### Startseite
 <table style="width:100%; border-collapse:collapse;">
