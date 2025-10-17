@@ -63,8 +63,7 @@ Regelmäßige Meetings gewährleisten Transparenz und Fortschritt:
 - GitLab (Repository, Issues, Wiki)
 - Figma (Mockups & UI-Design)
 - HTML / CSS / JavaScript
-- ggf. React oder Vue (Frontend)
-- Python oder Node.js (Backend)
+- Python + Flask (Backend)
 
 ---
 
