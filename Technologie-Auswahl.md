@@ -5,6 +5,7 @@
 - Ruby 💎
 - Java ☕️
 - C 🧩
+- Flask
 
 ### Entscheidung – Vergleich geeigneter Programmiersprachen für die Berechnungslogik
 
