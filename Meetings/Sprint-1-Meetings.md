@@ -15,7 +15,7 @@
 
 ## Retrospective
 
-* [17.10.2025](/Meetings/Sprint-1-Meetings/Retrospective/17.10.2025)
+* [17.10.2025](/Meetings/Sprint-1-Meetings/Retrospektive/17.10.2025)
 
 ## Review
 
