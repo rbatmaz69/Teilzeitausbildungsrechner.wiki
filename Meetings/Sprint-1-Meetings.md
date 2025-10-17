@@ -18,4 +18,8 @@
 
 ## Retrospective
 
+* [17.10.2025](Meetings/Sprint-1-Meetings/Retrospective/15.10.2025)
+
 ## Review
+
+* [17.10.2025](Meetings/Sprint-1-Meetings/Review/15.10.2025)
