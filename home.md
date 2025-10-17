@@ -31,11 +31,6 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 
 ## Teammitglieder
 
-✅ [David](@dschiefer)\
-✅ [Bilal](@rbatmaz)\
-✅ [Patrick](@palange)\
-✅ [Johannes](@jkeller5)
-
 ### [Refik Bilal Batmaz](@rbatmaz)
 
 ![IMG_20251004_132514-Photoroom.png](uploads/4c98813f5b84ade72320fa22485200ad/IMG_20251004_132514-Photoroom.png){width="198" height="198"}
