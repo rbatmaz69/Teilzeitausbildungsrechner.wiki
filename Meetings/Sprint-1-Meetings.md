@@ -13,7 +13,7 @@
 
 * [15.10.2025](/Meetings/Sprint-1-Meetings/Präsentationsvorbereitung/15.10.2025)
 
-## Retrospective
+## Retrospektive
 
 * [17.10.2025](/Meetings/Sprint-1-Meetings/Retrospektive/17.10.2025)
 
