@@ -8,7 +8,7 @@
 
 ## Präsentationsvorbereitung
 
-## Retrospective
+## Retrospektive
 
 ## Review
 
