@@ -4,5 +4,4 @@
 
 ### [Sprint 2 Meetings](/Meetings/Sprint-2-Meetings)
 
-### [Sprint 3 Meetings]
 
