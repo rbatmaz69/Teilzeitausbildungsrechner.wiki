@@ -1,4 +1,4 @@
-# List of Sprin 1 Meetings of Group Echo
+# List of Sprin 2 Meetings of Group Echo
 
 ## Planning Meetings
 
