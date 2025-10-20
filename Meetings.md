@@ -1,9 +1,9 @@
 # Overview of all Meetings of each Sprint
 
-### Sprint 1
+### Sprint 1 Meetings
 
-### Sprint 2
+### Sprint 2 Meetings
 
-### Sprint 3
+### Sprint 3 Meetings
  
 
