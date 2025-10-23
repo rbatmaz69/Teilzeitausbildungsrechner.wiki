@@ -1,3 +1,6 @@
+---
+title: Mockups
+---
 # :art: Mockups
 
 Hier zeigen wir die UI-Mockups unseres **Teilzeitrechners** in Desktop- und Mobile-Version.
