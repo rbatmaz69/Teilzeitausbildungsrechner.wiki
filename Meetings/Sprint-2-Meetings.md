@@ -7,6 +7,8 @@
 
 ## Daily Meetings
 
+* [23.10.2025](/Meetings/Sprint-2-Meetings/Daily-Meetings/23.10.2025)
+
 ## Präsentationsvorbereitung
 
 ## Retrospektive
