@@ -61,7 +61,7 @@ Entwickler:in
 
 * :compass: [Projektübersicht](./Projekt%C3%BCbersicht)
 * :date: [Zeitplan](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/cadences)
-* :gear: [Technische Dokumentation](./Technologie%20Auswahl)
+* :gear: [Technische Dokumentation](Projektübersicht/Technologie-Auswahl)
 * :bookmark_tabs: [Sprint-Meetings & Retrospektiven](./Meetings)
 
 ---
