@@ -1,17 +1,39 @@
-# List of Sprin 2 Meetings of Group Echo
+# 🗂️ Sprint 2 Meetings – Headline Hackers
 
-## Planning Meetings
+Eine Übersicht aller Meetings des Sprints 2.  
+Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
-* [20.10.2025](/Meetings/Sprint-2-Meetings/Planning-Meetings/20.10.2025)
-* [22.10.2025](/Meetings/Sprint-2-Meetings/Planning-Meetings/22.10.2025)
+---
 
-## Daily Meetings
+## 📌 Planning Meetings
 
-* [23.10.2025](/Meetings/Sprint-2-Meetings/Daily-Meetings/23.10.2025)
+- [20.10.2025]( /Meetings/Sprint-2-Meetings/Planning-Meetings/20.10.2025)  
+- [22.10.2025]( /Meetings/Sprint-2-Meetings/Planning-Meetings/22.10.2025)  
 
-## Präsentationsvorbereitung
+---
 
-## Retrospektive
+## 📅 Daily Meetings
 
-## Review
+- [23.10.2025]( /Meetings/Sprint-2-Meetings/Daily-Meetings/23.10.2025)  
 
+---
+
+## 🎯 Präsentationsvorbereitung
+
+- (Keine Einträge bisher)  
+
+---
+
+## 🔄 Retrospektive
+
+- (Keine Einträge bisher)  
+
+---
+
+## ✅ Review
+
+- (Keine Einträge bisher)  
+
+---
+
+✨ *Übersicht gepflegt von Headline Hackers – einfach auf das Datum klicken, um das Meeting direkt zu öffnen.*
