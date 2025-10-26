@@ -70,4 +70,4 @@ Entwickler:in
 
 :e-mail: **rbatmaz@stud.hs-heilbronn.de**
 
-:clock4: Letzte Aktualisierung: _{{ "now" | date: "14.10.25" }}_
+:clock4: Letzte Aktualisierung: _{{ "now" | date: "24.10.25" }}_
