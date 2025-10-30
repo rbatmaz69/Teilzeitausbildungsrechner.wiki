@@ -85,6 +85,12 @@ Regelmäßige Meetings gewährleisten Transparenz und Fortschritt:
 
 ---
 
+## :bookmark_tabs: Projektauftrag 
+
+- [Projektauftrag_Gruppe04.pdf](uploads/8c46ba70592c88160928d25cf5000ba7/Projektauftrag_Gruppe04.pdf)
+
+---
+
 ## :link: Verweise
 
 - [:art: Mockups](./Mockups)
