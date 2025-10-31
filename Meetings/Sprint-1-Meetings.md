@@ -16,6 +16,10 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ---
 
+## 📋 Grooming Meetings
+
+---
+
 ## 📅 Daily Meetings
 
 ---
