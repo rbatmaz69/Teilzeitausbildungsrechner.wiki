@@ -9,7 +9,6 @@
 ---
 
 ## 🎯 Sprintziel
-{{ Beschreibung des Sprintziels und der Hauptaufgaben }}
 
 ---
 
