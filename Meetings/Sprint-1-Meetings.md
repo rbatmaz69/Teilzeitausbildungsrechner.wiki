@@ -7,16 +7,16 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ## 📌 Planning Meetings
 
-- [01.10.2025]( /Meetings/Sprint-1-Meetings/Planning-Meetings/01.10.2025)  
-- [02.10.2025]( /Meetings/Sprint-1-Meetings/Planning-Meetings/02.10.2025)  
-- [06.10.2025]( /Meetings/Sprint-1-Meetings/Planning-Meetings/06.10.2025)  
-- [08.10.2025]( /Meetings/Sprint-1-Meetings/Planning-Meetings/08.10.2025)  
-- [09.10.2025]( /Meetings/Sprint-1-Meetings/Planning-Meetings/09.10.2025)  
-- [13.10.2025]( /Meetings/Sprint-1-Meetings/Planning-Meetings/13.10.2025)  
-
 ---
 
 ## 📋 Grooming Meetings
+
+- [01.10.2025]( /Meetings/Sprint-1-Meetings/Grooming-Meetings/01.10.2025)  
+- [02.10.2025]( /Meetings/Sprint-1-Meetings/Grooming-Meetings/02.10.2025)  
+- [06.10.2025]( /Meetings/Sprint-1-Meetings/Grooming-Meetings/06.10.2025)  
+- [08.10.2025]( /Meetings/Sprint-1-Meetings/Grooming-Meetings/08.10.2025)  
+- [09.10.2025]( /Meetings/Sprint-1-Meetings/Grooming-Meetings/09.10.2025)  
+- [13.10.2025]( /Meetings/Sprint-1-Meetings/Grooming-Meetings/13.10.2025)  
 
 ---
 
