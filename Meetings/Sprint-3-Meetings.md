@@ -7,7 +7,7 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ## 📌 Planning Meetings
 
-- [30.10.2025](/Meetings/Sprint-3-Meetings/Planning-Meetings/31.10.2025)  
+- [30.10.2025](/Meetings/Sprint-3-Meetings/Planning-Meetings/30.10.2025)  
 
 ---
 
