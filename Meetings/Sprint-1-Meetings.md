@@ -16,6 +16,10 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ---
 
+## 📅 Daily Meetings
+
+---
+
 ## 🎯 Präsentationsvorbereitung
 
 - [15.10.2025]( /Meetings/Sprint-1-Meetings/Präsentationsvorbereitung/15.10.2025)  
