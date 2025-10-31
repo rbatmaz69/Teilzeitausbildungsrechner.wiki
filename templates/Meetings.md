@@ -1,3 +1,6 @@
+---
+title: Meetings
+---
 # Meeting
 
 ## Anwesenheit
