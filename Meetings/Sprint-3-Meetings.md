@@ -1,34 +1,30 @@
-# 🗂️ Sprint Meetings – Headline Hackers
+# :dividers: Sprint Meetings – Headline Hackers
 
-Eine Übersicht aller Meetings des Sprints .  
+Eine Übersicht aller Meetings des Sprints .\
 Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ---
 
-## 📌 Planning Meetings
+## :pushpin: Planning Meetings
 
-- [30.10.2025](/Meetings/Sprint-3-Meetings/Planning-Meeting/30.10.2025)  
-
----
-
-## 📋 Grooming Meetings
+- [30.10.2025](/Meetings/Sprint-3-Meetings/Planning-Meeting/30.10.2025)
 
 ---
 
-## 📅 Daily Meetings
+## :clipboard: Grooming Meetings
 
 ---
 
-## 🎯 Präsentationsvorbereitung
+## :date: Daily Meetings
 
 ---
 
-## 🔄 Retrospektive
+## :arrows_counterclockwise: Retrospektive
 
 ---
 
-## ✅ Review
+## :white_check_mark: Review
 
 ---
 
-✨ *Übersicht gepflegt von Headline Hackers – einfach auf das Datum klicken, um das Meeting direkt zu öffnen.*
+:sparkles: _Übersicht gepflegt von Headline Hackers – einfach auf das Datum klicken, um das Meeting direkt zu öffnen._
