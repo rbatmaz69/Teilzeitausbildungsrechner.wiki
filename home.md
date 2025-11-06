@@ -29,31 +29,28 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 
 ---
 
-## Teammitglieder
+## :busts_in_silhouette: Team Headline Hackers
 
-### Refik Bilal Batmaz
+<table>
+<tr>
+<td align="center">
 
-![IMG_20251004_132514-Photoroom.png](uploads/4c98813f5b84ade72320fa22485200ad/IMG_20251004_132514-Photoroom.png){width="198" height="198"}
+![IMG_20251004_132514-Photoroom.png](uploads/4c98813f5b84ade72320fa22485200ad/IMG_20251004_132514-Photoroom.png){width="150" height="150"}<br>**Refik Bilal Batmaz**<br>_Product Owner_
+</td>
+<td align="center">
 
-Product Owner
+![ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png](uploads/1cf3fd978b744a84ba05bcd3d1939027/ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png){width=129 height=171}<br>**David Schiefer**<br>_Scrum Master_
+</td>
+<td align="center">
 
-### David Schiefer
+![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="150" height="180"}<br>**Johannes Keller**<br>_Entwickler_
+</td>
+<td align="center">
 
-![ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png](uploads/1cf3fd978b744a84ba05bcd3d1939027/ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png){width="197" height="263"}
-
-Scrum Master
-
-### Johannes Keller
-
-![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="197" height="241"}
-
-Entwickler:in
-
-### Patrick Lange
-
-![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="198" height="196"}
-
-Entwickler:in
+![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width=177 height=177}<br>**Patrick Lange**<br>_Entwickler_
+</td>
+</tr>
+</table>
 
 ---
 
