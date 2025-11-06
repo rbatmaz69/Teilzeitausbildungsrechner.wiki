@@ -18,6 +18,7 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 ## :date: Daily Meetings
 
 - [03.11.2025](/Meetings/Sprint-3-Meetings/Daily-Meetings/03.11.2025)
+- [05.11.2025](/Meetings/Sprint-3-Meetings/Daily-Meetings/05.11.2025)
 
 ---
 
