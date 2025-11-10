@@ -35,19 +35,31 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 <tr>
 <td align="center">
 
-![IMG_20251004_132514-Photoroom.png](uploads/4c98813f5b84ade72320fa22485200ad/IMG_20251004_132514-Photoroom.png){width=174 height=174}<br>**Refik Bilal Batmaz**<br>_Product Owner_
+![IMG_20251004_132514-Photoroom.png](uploads/4c98813f5b84ade72320fa22485200ad/IMG_20251004_132514-Photoroom.png){width="174" height="174"}<br>**Refik Bilal Batmaz**
+
+@rbatmaz\
+_Product Owner_
 </td>
 <td align="center">
 
-![ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png](uploads/1cf3fd978b744a84ba05bcd3d1939027/ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png){width="129" height="171"}<br>**David Schiefer**<br>_Scrum Master_
+![ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png](uploads/1cf3fd978b744a84ba05bcd3d1939027/ec08b8cf-bae1-40ae-90ac-f53cfb883646-removebg-preview.png){width="129" height="171"}<br>**David Schiefer**
+
+@dschiefer\
+_Scrum Master_
 </td>
 <td align="center">
 
-![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width=143 height=171}<br>**Johannes Keller**<br>_Entwickler_
+![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width="143" height="171"}<br>**Johannes Keller**
+
+@jkeller5\
+_Entwickler_
 </td>
 <td align="center">
 
-![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="177" height="177"}<br>**Patrick Lange**<br>_Entwickler_
+![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="177" height="177"}<br>**Patrick Lange**
+
+@palange\
+_Entwickler_
 </td>
 </tr>
 </table>
