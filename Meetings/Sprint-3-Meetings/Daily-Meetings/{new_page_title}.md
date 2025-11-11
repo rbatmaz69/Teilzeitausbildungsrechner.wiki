@@ -18,7 +18,7 @@
 
 | Name        | User Story | Status / Kommentar | Fortschritt |
 |--------------|-------------|--------------------|--------------|
-| **Patrick**  | #22 | Rechner mobil bedienen: Arbeit begonnen, Umsetzung läuft. | 🔄 In Bearbeitung |
+| **Patrick**  | #22 | Rechner mobil bedienen: abgeschlossen. | ✅ Fertig |
 | **Patrick**  | #7  | Wird heute gestartet und soll weitgehend fertiggestellt werden. | 🕒 Noch nicht begonnen |
 | **Patrick**  | –   | Behebt aktuell Fehler, die durch Tests aus Johannes’ User Stories aufgedeckt wurden. | 🔧 Fehlerbehebung |
 | **Bilal**    | #32 | Klare API-Struktur abgeschlossen. | ✅ Fertig |
