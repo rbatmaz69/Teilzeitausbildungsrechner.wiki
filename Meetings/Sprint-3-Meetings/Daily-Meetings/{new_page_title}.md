@@ -22,7 +22,7 @@
 | **Patrick**  | #7  | Wird heute gestartet und soll weitgehend fertiggestellt werden. | 🕒 Noch nicht begonnen |
 | **Patrick**  | –   | Behebt aktuell Fehler, die durch Tests aus Johannes’ User Stories aufgedeckt wurden. | 🔧 Fehlerbehebung |
 | **Bilal**    | #32 | Klare API-Struktur abgeschlossen. | ✅ Fertig |
-| **Bilal**    | #35 | Neue User Story – aktuell in Bearbeitung. | 🔄 In Bearbeitung |
+| **Bilal**    | #35 | Neue User Story – aktuell in Bearbeitung. | 🕒 Noch nicht begonnen |
 | **Bilal**    | #48, #49, #50, #51, #52 | Neue User Stories erstellt und ins Produkt-Backlog aufgenommen. | 🆕 Hinzugefügt |
 | **Johannes** | #43 | Wird abgeschlossen, sobald die aufgedeckten Fehler behoben sind. | 🔄 In Bearbeitung |
 | **Johannes** | #31 | Startet nach Abschluss und Fehlerbehebung der vorherigen Stories. | 🕒 Noch nicht begonnen |
