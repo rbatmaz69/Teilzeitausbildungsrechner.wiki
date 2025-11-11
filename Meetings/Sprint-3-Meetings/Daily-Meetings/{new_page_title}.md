@@ -11,8 +11,8 @@
 
 ## Zeit und Ort
 
-**Ort:** Vor Ort in der Hochschule Heilbronn\
-**Dauer:** 15:10 - 15:20 Uhr
+**Ort:** Online über Discord\
+**Dauer:** 11:35 – 11:50 Uhr
 
 ## Status-Updates pro Teammitglied
 
