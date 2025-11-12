@@ -1,6 +1,4 @@
----
-title: "\U0001F4DD Meetings"
----
+
 # 🗓️ Übersicht aller Meetings nach Sprints
 
 Willkommen in der zentralen Übersicht aller **Meeting-Dokumentationen**.  
