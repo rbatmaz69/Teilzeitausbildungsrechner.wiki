@@ -1,6 +1,4 @@
----
-title: "\U0001F501 Retrospektive"
----
+
 Unsere **Retrospektive** dient der **Reflexion des letzten Sprints** aus Sicht des Teams.  
 Ziel ist es, die **Zusammenarbeit, Prozesse und Kommunikation** zu verbessern – also **wie** das Team gearbeitet hat, nicht **was** es produziert hat.
 
