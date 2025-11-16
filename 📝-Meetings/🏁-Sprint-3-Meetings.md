@@ -22,6 +22,7 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 - [06.11.2025](/Meetings/Sprint-3-Meetings/Daily-Meetings/06.11.2025)
 - [10.11.2025](/Meetings/Sprint-3-Meetings/Daily-Meetings/10.11.2025)
 - [12.11.2025](/📝-Meetings/🏁-Sprint-3-Meetings/🕐-Daily-Meetings/📆-12.11.2025)
+- [13.11.2025](/📝-Meetings/🏁-Sprint-3-Meetings/🕐-Daily-Meetings/📆-13.11.2025)
 
 ---
 
