@@ -34,7 +34,7 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ## :white_check_mark: Review
 
-- [13.11.2025](/📝-Meetings/🏁-Sprint-3-Meetings/🧾-Review/📆-13.11.2025)
+- [13.11.2025](/📝-Meetings/🏁-Sprint-3-Meetings/🧾-Review/🗓️13.11.2025)
 
 ---
 
