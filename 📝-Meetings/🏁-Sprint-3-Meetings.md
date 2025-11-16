@@ -27,6 +27,8 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ## :arrows_counterclockwise: Retrospektive
 
+- [13.11.2025](/📝-Meetings/🏁-Sprint-3-Meetings/🔁-Retrospektive/📆-13.11.2025)
+
 ---
 
 ## :white_check_mark: Review
