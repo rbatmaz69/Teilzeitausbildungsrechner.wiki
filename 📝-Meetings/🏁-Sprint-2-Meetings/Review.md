@@ -1,7 +1,7 @@
 ---
 title: "\U0001F9FE Review"
 ---
-## Review – Beschreibung
+
 Unser **Sprint Review** bewertet den **aktuellen Stand des Produkts** und den **Fortschritt des Teams**.  
 Hier steht das **Ergebnis des Sprints** im Mittelpunkt – also **was** das Team erreicht hat, präsentiert und wie Stakeholder darauf reagieren.
 
