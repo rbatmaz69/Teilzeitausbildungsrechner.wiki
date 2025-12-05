@@ -35,10 +35,7 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 <tr>
 <td align="center">
 
-
-![Batmaz_4972 BEK-Photoroom.png](uploads/a184aa078baa952a133e4acc7ba392aa/Batmaz_4972_BEK-Photoroom.png){width=108 height=157}\
-**Refik Bilal Batmaz** @rbatmaz\
-_Product Owner_
+![Batmaz_4972 BEK-Photoroom.png](uploads/a184aa078baa952a133e4acc7ba392aa/Batmaz_4972_BEK-Photoroom.png){width=118 height=171}<br>**Refik Bilal Batmaz** @rbatmaz<br>_Product Owner_
 </td>
 <td align="center">
 
