@@ -1,4 +1,4 @@
-# :dividers: Sprint 1 Meetings – Headline Hackers
+# :dividers: Sprint 4 Meetings – Headline Hackers
 
 Eine Übersicht aller Meetings des Sprints 4.\
 Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
