@@ -1,4 +1,4 @@
-# 📊 Usability-Test – Teilzeitausbildungsrechner  
+# Usability-Test – Teilzeitausbildungsrechner  
 *Team: Headline Hackers*
 
 ---
