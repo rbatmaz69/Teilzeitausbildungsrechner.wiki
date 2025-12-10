@@ -5,17 +5,29 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ---
 
+## :pushpin: Planning Meetings
+
+- [13.11.2025](/📝-Meetings/🏁-Sprint-5-Meetings/📌-Planning-Meeting/📆-13.11.2025)
+
+---
+
 ## :clipboard: Grooming Meetings
 
-- [01.10.2025](/Meetings/Sprint-5-Meetings/Grooming-Meetings/28.11.2025)
+- [28.11.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🛠️-Grooming-Meeting/📆-28.11.2025)
+- [08.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🛠️-Grooming-Meeting/📆-08.12.2025)
+- [10.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🛠️-Grooming-Meeting/📆-10.12.2025)
 
 ---
 
 ## :date: Daily Meetings
 
----
+- [27.11.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/📆-27.11.2025)
+- [01.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/📆-01.12.2025)
+- [03.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/📆-03.12.2025)
+- [04.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/📆-04.12.2025)
+- [08.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/📆-08.12.2025)
+- [10.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/📆-10.12.2025)
 
-## :dart: Präsentationsvorbereitung
 
 ---
 
