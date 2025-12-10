@@ -129,3 +129,4 @@ Der Teilzeitrechner ist insgesamt **gut nutzbar**, jedoch gibt es klare Optimier
 
 Die vorgeschlagenen Maßnahmen verbessern die Usability erheblich.
 
+[](url[Usability-Bericht_Gruppe04_28.11.25_V1.0.pdf](uploads/2dc6703783d4f0e2fe80f1b475626ddd/Usability-Bericht_Gruppe04_28.11.25_V1.0.pdf))
