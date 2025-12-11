@@ -7,7 +7,7 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ## :pushpin: Planning Meetings
 
-- [13.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/📌-Planning-Meeting/📆-13.11.2025)
+- [13.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/📌-Planning-Meeting/🗓️-13.11.2025)
 
 ---
 
