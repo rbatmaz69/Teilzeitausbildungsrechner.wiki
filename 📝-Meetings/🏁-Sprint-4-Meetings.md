@@ -22,7 +22,7 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ## :date: Daily Meetings
 
-- [17.11.2025]📝-Meetings/🏁-Sprint-4-Meetings/🕐-Daily-Meetings/🗓️-17.11.2025
+- [17.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🕐-Daily-Meetings/🗓️-17.11.2025)
 - [19.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🕐-Daily-Meetings/📆-19.11.2025)
 - [20.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🕐-Daily-Meetings/📆-20.11.2025)
 - [24.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🕐-Daily-Meetings/📆-24.11.2025)
