@@ -14,7 +14,7 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 ## :clipboard: Grooming Meetings
 
 - [14.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🛠️-Grooming-Meeting/📆-14.11.2025)
-- [16.11.2025](📝-Meetings/🏁-Sprint-4-Meetings/🛠️-Grooming-Meeting/🗓️-16.11.2025)
+- [16.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🛠️-Grooming-Meeting/🗓️-16.11.2025)
 - [17.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🛠️-Grooming-Meeting/📆-17.11.2025)
 - [25.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🛠️-Grooming-Meeting/📆-25.11.2025)
 
