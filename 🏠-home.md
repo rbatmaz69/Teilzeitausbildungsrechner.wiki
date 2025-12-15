@@ -35,7 +35,7 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 <tr>
 <td align="center">
 
-![Batmaz_4972 BEK-Photoroom.png](uploads/a184aa078baa952a133e4acc7ba392aa/Batmaz_4972_BEK-Photoroom.png){width=118 height=171}<br>**Refik Bilal Batmaz** @rbatmaz<br>_Product Owner_
+![Batmaz_4972 BEK-Photoroom.png](uploads/a184aa078baa952a133e4acc7ba392aa/Batmaz_4972_BEK-Photoroom.png){width="118" height="171"}<br>**Refik Bilal Batmaz** @rbatmaz<br>_Product Owner_
 </td>
 <td align="center">
 
@@ -47,7 +47,10 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 </td>
 <td align="center">
 
-![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="177" height="177"}<br>**Patrick Lange** @palange<br>_Entwickler_
+![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width=243 height=243}<br>**Patrick Lange**
+
+ @palange\
+_Entwickler_
 </td>
 </tr>
 </table>
