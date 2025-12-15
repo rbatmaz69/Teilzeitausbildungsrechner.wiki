@@ -4,7 +4,7 @@
 <tr>
 <td>
 
-# :house: Willkommen im Projekt **(Headline Hackers)**
+# :house: Willkommen im Project **(Headline Hackers)**
 
 Ein gemeinsames Scrum-Projekt zur Entwicklung des **Teilzeitrechners für Auszubildende**
 </td>
