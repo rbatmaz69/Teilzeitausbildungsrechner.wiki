@@ -43,13 +43,11 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 </td>
 <td align="center">
 
-![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width=195 height=231}<br>**Johannes Keller** @jkeller5<br>_Entwickler_
+![johannes.jpg](uploads/02089684c477c0ab23645b349e8af6d1/johannes.jpg){width=185 height=219}<br>**Johannes Keller** @jkeller5<br>_Entwickler_
 </td>
 <td align="center">
 
-![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="226" height="253"} <br>**Patrick Lange**<br>
-@palange\
-_Entwickler_
+![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="226" height="253"} <br>**Patrick Lange**<br> @palange<br>_Entwickler_
 </td>
 </tr>
 </table>
