@@ -47,9 +47,12 @@ Wir arbeiten nach dem **Scrum-Framework** und setzen auf enge Zusammenarbeit, it
 </td>
 <td align="center">
 
-![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width=226 height=253} <br>**Patrick Lange** @palange<br>_Entwickler_
-</td>
+![Bild2.jpg](uploads/e6198395cfde983a060384d9b76a2705/Bild2.jpg){width="226" height="253"} <br>**Patrick Lange** 
 
+@palange\
+_Entwickler_
+</td>
+</tr>
 </table>
 
 ---
