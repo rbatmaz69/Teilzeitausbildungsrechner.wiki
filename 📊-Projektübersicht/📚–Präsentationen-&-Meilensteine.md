@@ -19,7 +19,7 @@ In der ersten Präsentation haben wir unser Projekt erstmals vorgestellt. Der Fo
 - 👥 Teamaufteilung & Rollen  
 
 📎 **Präsentation:**  
-➡️ [Link zur Meilenstein-1-Präsentation einfügen]
+➡️ [Präsentation_Meilenstein_1.pdf](uploads/6a5a1c5d304fc7f7f2e5f6388b16d646/Präsentation_Meilenstein_1.pdf)
 
 ---
 
@@ -37,7 +37,7 @@ Die zweite Präsentation beschäftigte sich vollständig mit dem **Usability Tes
 - 🔧 Abgeleitete Verbesserungsmaßnahmen  
 
 📎 **Präsentation:**  
-➡️ [Link zur Meilenstein-2-Präsentation einfügen]
+➡️ 
 
 ---
 
@@ -55,7 +55,7 @@ In der dritten und letzten Präsentation haben wir den **gesamten Projektverlauf
 - 🔮 Ausblick auf mögliche Weiterentwicklungen  
 
 📎 **Präsentation:**  
-➡️ [Link zur Meilenstein-3-Präsentation einfügen]
+➡️ 
 
 ---
 
