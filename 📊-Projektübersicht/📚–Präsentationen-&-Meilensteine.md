@@ -1,3 +1,6 @@
+---
+title: "\U0001F4DAPräsentationen & Meilensteine"
+---
 Hier findet ihr alle **Präsentationen zu unseren drei Meilensteinen**, inklusive kurzer Beschreibungen zum jeweiligen Fokus und Inhalt.
 
 ---
