@@ -37,7 +37,7 @@ Die zweite Präsentation beschäftigte sich vollständig mit dem **Usability Tes
 - 🔧 Abgeleitete Verbesserungsmaßnahmen  
 
 📎 **Präsentation:**  
-➡️ [Präsentation_Meilenstein_2.pdf]()
+➡️ [Präsentation_Meilenstein_2.pdf](uploads/011ada5118a5a8862a888a6de95df42c/Präsentation_Meilenstein_2-1.pdf)
 
 ---
 
