@@ -27,7 +27,7 @@ Hier findest du die Links zu den einzelnen Sprints und deren Besprechungsnotizen
 > Fokus auf Accessibility, Mehrsprachigkeit, UI-Feinschliff und zusätzliche Features.
 
 ### 🟤 [Sprint 7 – Feinschliff & Präsentationsvorbereitung](/📝-Meetings/🏁-Sprint-7-Meetings)
-> Finaler Review, Retrospektive, Abschlusspräsentation, Docker-Deployment und Vorbereitung der Abschlusspräsentation.
+> Finaler Review, Retrospektive, Abschlusspräsentation und Docker-Deployment.
 
 ### ⚫ [Sprint 8 – Projektabschluss & Abgabe](/📝-Meetings/🏁-Sprint-8-Meetings)
 > Bugfixes, letzte Optimierungen, und Projektabgabe.
