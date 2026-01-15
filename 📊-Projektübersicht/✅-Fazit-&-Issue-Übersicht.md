@@ -73,10 +73,23 @@ Der Teilzeitrechner steht damit als **funktionsfähiger Prototyp** zur Verfügun
 
 ### 👨‍💻 @jkeller5
 
-| Issue-ID | Titel | Status |
-|--------|------|--------|
-| #67 | Beispiel: Frontend-Komponenten | ✅ Abgeschlossen |
-| #XX | Beispiel: UI-Anpassungen | ✅ Abgeschlossen |
+| Issue-ID | Titel | Priorität | Status |
+|--------|------|-----------|--------|
+| #59 | User Story 1.2: Eingabevalidierung für Arbeitszeit-Felder | 🔴 Major | ✅ Abgeschlossen |
+| #72 | User Story 52: Hilfreiche Verlinkungen im Bereich „Wichtige Hinweise“ ergänzen (Dummy-Links) | 🔴 Major | ✅ Abgeschlossen |
+| #18 | User Story 22: Automatisierte Tests für alle Berechnungen | 🔴 Major | ✅ Abgeschlossen |
+| #33 | User Story 24: Sicherheitsaspekte früh integrieren | 🔴 Major | ✅ Abgeschlossen |
+| #31 | User Story 21: Quellcode modular aufbauen | 🔴 Major | ✅ Abgeschlossen |
+| #44 | User Story 33: Testdateien zusammenführen und erweitern | 🔴 Major | ✅ Abgeschlossen |
+| #43 | User Story 32: Überprüfung der Codequalität im Frontend sicherstellen | 🔴 Major | ✅ Abgeschlossen |
+| #67 | User Story 46: Gesetzestexte als klappbares Accordion unter „Wichtige Hinweise“ verlinken | 🔴 Major | ✅ Abgeschlossen |
+| #53 | User Story 42: End-to-End- und Integrationstests für das Frontend | 🔴 Major | ✅ Abgeschlossen |
+| #47 | User Story 36: Automatisierte Docker-Tests in der Pipeline | 🟡 Minor | ✅ Abgeschlossen |
+| #50 | User Story 39: Bereitstellung über Docker Hub | 🟡 Minor | ✅ Abgeschlossen |
+| #46 | User Story 35: Docker-Anbindung der Anwendung sicherstellen | 🟡 Minor | ✅ Abgeschlossen |
+| #15 | User Story 8: Klare Farbführung im Design | 🟤 Trivial | ✅ Abgeschlossen |
+| #29 | User Story 19: README überarbeiten | 🟤 Trivial | ✅ Abgeschlossen |
+
 
 ---
 
