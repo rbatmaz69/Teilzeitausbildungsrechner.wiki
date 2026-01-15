@@ -33,7 +33,38 @@ Unser Rechner soll diese Regelungen **verständlich, interaktiv und transparent*
 
 ---
 
-## :busts_in_silhouette: Team & Rollen
+### :page_facing_up: Gesetzliche Grundlagen
+
+Die Berechnungslogik des Teilzeitrechners basiert auf den aktuellen gesetzlichen Regelungen zur Teilzeitberufsausbildung.  
+Zur besseren Nachvollziehbarkeit stellen wir hier die relevanten Rechtsgrundlagen als PDF zur Verfügung:
+
+- § 7a Berufsbildungsgesetz (BBiG)
+- § 27b Handwerksordnung (HwO)
+- § 8 Verkürzungsmöglichkeiten (BBiG)
+- Weitere begleitende Erläuterungen und Handlungsempfehlungen
+
+📎 [HA174.pdf](uploads/3f2940fdf5aeca8e9efa278d6f39eddd/HA174.pdf)
+📎 [Verkürzungsgründe.pdf](uploads/f6809f2f82471ee599275268b3ea6a56/Verkürzungsgründe.pdf)
+
+### :handshake: Externe Stakeholder
+
+Das Projekt wird fachlich und inhaltlich durch externe Partner begleitet, die eine zentrale Rolle im Kontext der Teilzeitberufsausbildung spielen:
+
+- **Agentur für Arbeit** – Beratung von Auszubildenden und Betrieben sowie Unterstützung bei Förderfragen
+- **Netzwerk Teilzeitausbildung Baden-Württemberg** – Fachlicher Austausch, Best Practices und Vernetzung
+- **Industrie- und Handelskammer (IHK)** – Prüfung und Genehmigung von Ausbildungsverträgen sowie rechtliche Einordnung
+
+### :office: Interne Stakeholder
+
+Auf institutioneller Ebene wird das Projekt durch folgende interne Stakeholder begleitet:
+
+- **Frau Dr. Nicola Marsden**
+- **Frau Yvonne Tang**
+- **Herr Andreas Heil**
+
+Sie unterstützen das Projekt im Rahmen der Lehrveranstaltung sowie bei organisatorischen und fachlichen Fragestellungen.
+
+## :busts_in_silhouette: Team & Rollen (Interne Stakeholder)
 
 Unser Team arbeitet nach dem **Scrum-Framework**.\
 Da wir eine kleine Gruppe sind, **entwickeln alle Teammitglieder gemeinsam**.\
