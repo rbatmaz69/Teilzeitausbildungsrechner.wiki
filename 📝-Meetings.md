@@ -11,27 +11,26 @@ Hier findest du die Links zu den einzelnen Sprints und deren Besprechungsnotizen
 ### 🟢 [Sprint 1 – Projektstart, Planung & Wiki-Aufbau](/Meetings/Sprint-1-Meetings)
 > Kick-off, Teamaufstellung, Zieldefinition, erste Planungen und Aufbau des Wikis.
 
-### 🟡 [Sprint 2 – Design & Struktur](/Meetings/Sprint-2-Meetings)
+### 🟡 [Sprint 2 – Frontend, Berechnungslogik & Backend-Tests](/Meetings/Sprint-2-Meetings)
 > Fokus auf Frontendentwicklung, Berechnungslogik des Teilzeitrechners und Testimplementierung für das Backend.
 
-### 🔵 [Sprint 3 – Implementierung Kernfunktionen](/📝-Meetings/🏁-Sprint-3-Meetings)
+### 🔵 [Sprint 3 – Internationalisierung & Frontend–Backend-Anbindung](/📝-Meetings/🏁-Sprint-3-Meetings)
 > Sprachumstellung von Deutsch auf Englisch und Verbindung von Frontend mit Backend.
 
-### 🟣 [Sprint 4 – Tests, CI/CD & Stabilisierung](/📝-Meetings/🏁-Sprint-4-Meetings)
-> Fokus auf  die Vorbereitung und Durchführung vom Usability-Tests, als auch die Implementierung von Eingabevalidierungen.
+### 🟣 [Sprint 4 – Usability-Tests & Eingabevalidierung](/📝-Meetings/🏁-Sprint-4-Meetings)
+> Fokus auf die Vorbereitung und Durchführung von Usability-Tests sowie die Implementierung von Eingabevalidierungen.
 
-### 🟠 [Sprint 5 – Usability-Tests & UX-Optimierung](/📝-Meetings/🏁-Sprint-5-Meetings)
->  Fokus auf die Umsetzung der Erkenntnisse aus dem Usability-Test.
+### 🟠 [Sprint 5 – Umsetzung der Usability-Erkenntnisse](/📝-Meetings/🏁-Sprint-5-Meetings)
+> Fokus auf die Umsetzung der Erkenntnisse aus dem Usability-Test.
 
-### 🔴 [Sprint 6 – Barrierefreiheit & Erweiterungen](/📝-Meetings/🏁-Sprint-6-Meetings)
-> Mehrsprachigkeit ausbauen und Bereitstellung des Rechners über Dockerhub.
+### 🔴 [Sprint 6 – Mehrsprachigkeit & Deployment (Docker)](/📝-Meetings/🏁-Sprint-6-Meetings)
+> Mehrsprachigkeit ausbauen und Bereitstellung des Rechners über Docker Hub.
 
-### 🟤 [Sprint 7 – Feinschliff & Präsentationsvorbereitung](/📝-Meetings/🏁-Sprint-7-Meetings)
-> Finaler Review, Retrospektive, Abschlusspräsentation und Bugfixes und Umsetzung eines Barrierefreiheitsbuttons.
+### 🟤 [Sprint 7 – Abschlussvorbereitung, Barrierefreiheit & Bugfixes](/📝-Meetings/🏁-Sprint-7-Meetings)
+> Finaler Review, Retrospektive, Abschlusspräsentation, Bugfixes und Umsetzung eines Barrierefreiheits-Buttons.
 
-### ⚫ [Sprint 8 – Projektabschluss & Abgabe](/📝-Meetings/🏁-Sprint-8-Meetings)
-> Sprachen um Arabisch und erweitern, Bugfixes, letzte Optimierungen, und Projektabgabe.
-
+### ⚫ [Sprint 8 – Erweiterte Sprachen & Projektabgabe](/📝-Meetings/🏁-Sprint-8-Meetings)
+> Erweiterung um Arabisch, Bugfixes, letzte Optimierungen und finale Projektabgabe.
 ---
 
 ## 🧭 Hinweise
