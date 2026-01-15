@@ -19,6 +19,7 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 - [08.01.2026](/📝-Meetings/🏁-Sprint-8-Meetings/🕐-Daily-Meetings/🗓️-08.01.2026)
 - [12.01.2026](/📝-Meetings/🏁-Sprint-8-Meetings/🕐-Daily-Meetings/🗓️-12.01.2026)
+- [15.01.2026](/📝-Meetings/🏁-Sprint-8-Meetings/🕐-Daily-Meetings/🗓️-15.01.2026)
 
 ---
 
