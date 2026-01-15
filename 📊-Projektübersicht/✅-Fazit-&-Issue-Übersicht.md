@@ -95,10 +95,19 @@ Der Teilzeitausbildungsrechner steht damit als **funktionsfähiger Rechner** zur
 
 ### 👨‍💻 @dschiefer
 
-| Issue-ID | Titel | Status |
-|--------|------|--------|
-| #49 | Beispiel: Scrum-Master-Aufgaben & Koordination | ✅ Abgeschlossen |
-| #XX | Beispiel: Review-Vorbereitung | ✅ Abgeschlossen |
+| Issue-ID | Titel | Priorität | Status |
+|--------|------|-----------|--------|
+| #12 | User Story 4: Wichtige Hinweise anzeigen | 🔴 Major | ✅ Abgeschlossen |
+| #23 | User Story 12: Sprache umstellen können | 🔴 Major | ✅ Abgeschlossen |
+| #54 | User Story 2.1: Verkürzungsgründe nach Kategorien auswählen | 🔴 Major | ✅ Abgeschlossen |
+| #10 | User Story 13: Labels über Ein- und Ausgabefeldern | 🔴 Major | ✅ Abgeschlossen |
+| #5 | User Story 2: Verkürzungsgründe auswählen | 🔴 Major | ✅ Abgeschlossen |
+| #14 | User Story 3: Übersicht des Ergebnisses anzeigen | 🔴 Major | ✅ Abgeschlossen |
+| #6 | User Story 3.2: Optimierte Ergebnisanzeige für mehr Klarheit & bessere Orientierung | 🔴 Major | ✅ Abgeschlossen |
+| #51 | User Story 40: Türkisch und Ukrainisch als Sprachmodelle integrieren | 🟡 Minor | ✅ Abgeschlossen |
+| #49 | User Story 38: Barrierefreie Nutzung der Anwendung | 🟡 Minor | ✅ Abgeschlossen |
+| #60 | User Story 43: Berechnungs-Button unter Verkürzungsgründen (Mobile) + Smooth-Scroll | 🟡 Minor | ✅ Abgeschlossen |
+| #25 | User Story 15: Programm läuft in einer Dockerumgebung | 🟡 Minor | ✅ Abgeschlossen |
 
 ---
 
