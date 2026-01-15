@@ -13,8 +13,9 @@ Der Teilzeitrechner steht damit als **funktionsfähiger Prototyp** zur Verfügun
 
 | Issue-ID | Titel | Status |
 |--------|------|--------|
-| #XX | Beispiel: Feinschliff UI & Barrierefreiheit | ✅ Abgeschlossen |
-| #XX | Beispiel: Dokumentation im Wiki | ✅ Abgeschlossen |
+| #19 | Laufendes Wiki-Update für Meetings | ✅ Abgeschlossen |
+| #40 | Meeting-Zeitleiste / Time Stamp | ✅ Abgeschlossen |
+| #41 | Laufendes Wiki-Update zur Optik und Struktur | ✅ Abgeschlossen |
 
 ---
 
