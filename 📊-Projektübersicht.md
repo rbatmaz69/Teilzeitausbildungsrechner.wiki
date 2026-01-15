@@ -133,7 +133,7 @@ Regelmäßige Meetings gewährleisten Transparenz und Fortschritt:
 - [:bookmark_tabs: Sprint-Meetings & Retrospektiven](./Meetings)
 - [:house: Zur Startseite](./home)
 - [👥 Personas](./Personas)
-- [:book : Readme](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/blob/89c5a8fc2a5b6063be5c093f7c0cc7f3cb93f4a4/README.md)
+- [:book: Readme](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/blob/89c5a8fc2a5b6063be5c093f7c0cc7f3cb93f4a4/README.md)
 
 
 ---
