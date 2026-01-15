@@ -8,7 +8,7 @@
 
 ## 📝 Kurzbeschreibung
 
-Der **Teilzeitrechner für Auszubildende** ist ein webbasiertes Tool zur Berechnung der Ausbildungsdauer bei einer Teilzeitberufsausbildung.  
+Der **Teilzeitausbildungsrechner für Auszubildende** ist ein webbasiertes Tool zur Berechnung der Ausbildungsdauer bei einer Teilzeitberufsausbildung.  
 Er unterstützt Auszubildende, Ausbildungsbetriebe und Kammern dabei, **transparent und nachvollziehbar** zu ermitteln, wie sich eine reduzierte Wochenarbeitszeit auf die Gesamtdauer der Ausbildung auswirkt.
 
 Der Rechner basiert auf den gesetzlichen Regelungen nach **§ 7a BBiG** und **§ 27b HwO** und stellt die Berechnungsschritte verständlich dar.
@@ -30,7 +30,7 @@ Im Rechner können folgende Angaben gemacht werden:
 
 ### 🔄 Berechnungslogik
 
-Der Teilzeitrechner:
+Der Teilzeitausbildungsrechner:
 
 - berechnet das **Verhältnis zwischen Vollzeit- und Teilzeitarbeitszeit**
 - ermittelt die daraus resultierende **verlängerte Ausbildungsdauer**
