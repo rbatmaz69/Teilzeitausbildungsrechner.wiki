@@ -36,44 +36,36 @@ Der Teilzeitrechner steht damit als **funktionsfähiger Prototyp** zur Verfügun
 
 ---
 
-## 👤 Issues nach Verantwortlichen
+## 👤 Issues nach Verantwortlichen 
+#### 🔴 Major | 🟡 Minor | 🟤 Trivial | 🟢 Operations
+
 
 ### 👨‍💼 @rbatmaz
 
 | Issue-ID | Titel | Priorität | Status |
 |--------|------|-----------|--------|
-| #38 | User Story 28: Klar strukturierte Berechnungslogik entwickeln | Major | ✅ Abgeschlossen |
-| #57 | User Story 3.1: Überarbeitete Ergebnisübersicht mit finaler Verkürzungslogik | Major | ✅ Abgeschlossen |
-| #56 | User Story 1.1: Synchronisierung der Teilzeit-Eingaben | Major | ✅ Abgeschlossen |
-| #71 | User Story 51: README und Code-Kommentare überarbeiten | Major | ✅ Abgeschlossen |
-| #42 | User Story 31: Verbindung zwischen Frontend und Backend sicherstellen | Major | ✅ Abgeschlossen |
-| #32 | User Story 23: Klare API-Struktur | Major | ✅ Abgeschlossen |
-| #65 | User Story 2.3: Entfernen nicht relevanter Verkürzungsgründe | Major | ✅ Abgeschlossen |
-| #27 | User Story 34.1: Optimierung der Startseite – Orientierung & Navigation | Major | ✅ Abgeschlossen |
-| #9 | User Story 1.3: Eingabebereich – Klarheit & Bedienbarkeit erhöhen | Major | ✅ Abgeschlossen |
+| #38 | User Story 28: Klar strukturierte Berechnungslogik entwickeln | 🔴 Major | ✅ Abgeschlossen |
+| #57 | User Story 3.1: Überarbeitete Ergebnisübersicht mit finaler Verkürzungslogik | 🔴 Major | ✅ Abgeschlossen |
+| #56 | User Story 1.1: Synchronisierung der Teilzeit-Eingaben | 🔴 Major | ✅ Abgeschlossen |
+| #71 | User Story 51: README und Code-Kommentare überarbeiten | 🔴 Major | ✅ Abgeschlossen |
+| #42 | User Story 31: Verbindung zwischen Frontend und Backend sicherstellen | 🔴 Major | ✅ Abgeschlossen |
+| #32 | User Story 23: Klare API-Struktur | 🔴 Major | ✅ Abgeschlossen |
+| #65 | User Story 2.3: Entfernen nicht relevanter Verkürzungsgründe | 🔴 Major | ✅ Abgeschlossen |
+| #27 | User Story 34.1: Optimierung der Startseite – Orientierung & Navigation | 🔴 Major | ✅ Abgeschlossen |
+| #9 | User Story 1.3: Eingabebereich – Klarheit & Bedienbarkeit erhöhen | 🔴 Major | ✅ Abgeschlossen |
+| #39 | User Story 29: Berechnungen kommentieren | 🟡 Minor | ✅ Abgeschlossen |
+| #45 | User Story 34: Startseite mit Beschreibung des Teilzeitrechners für Mobile | 🟡 Minor | ✅ Abgeschlossen |
+| #70 | User Story 50: Weitere Sprachen integrieren (Arabisch, Französisch, Russisch, Polnisch, Rumänisch) | 🟡 Minor | ✅ Abgeschlossen |
+| #69 | User Story 49: Barrierefreiheits-Button – Menü öffnen/schließen & erweiterte Einstellungen | 🟡 Minor | ✅ Abgeschlossen |
+| #35 | User Story 26: Code dokumentieren | 🟡 Minor | ✅ Abgeschlossen |
+| #34 | User Story 25: Logging einbauen | 🟡 Minor | ✅ Abgeschlossen |
+| #64 | User Story 45: Optimierung des Teilzeitrechners für die Desktop-Version | 🟡 Minor | ✅ Abgeschlossen |
+| #63 | User Story 44: Optimierte Desktop-Startseite für den Teilzeitrechner | 🟡 Minor | ✅ Abgeschlossen |
+| #37 | User Story 30: Dummy-Daten zum Testen | 🟤 Trivial | ✅ Abgeschlossen |
+| #48 | User Story 37: Dark Mode für bessere Lesbarkeit | 🟤 Trivial | ✅ Abgeschlossen |
+| #3 | Mockup erstellen | 🟢 Operations | ✅ Abgeschlossen |
+| #17 | Projektübersicht im Wiki erstellen | 🟢 Operations | ✅ Abgeschlossen |
 
-
-| Issue-ID | Titel | Priorität | Status |
-|--------|------|-----------|--------|
-| #39 | User Story 29: Berechnungen kommentieren | Minor | ✅ Abgeschlossen |
-| #45 | User Story 34: Startseite mit Beschreibung des Teilzeitrechners für Mobile | Minor | ✅ Abgeschlossen |
-| #70 | User Story 50: Weitere Sprachen integrieren (Arabisch, Französisch, Russisch, Polnisch, Rumänisch) | Minor | ✅ Abgeschlossen |
-| #69 | User Story 49: Barrierefreiheits-Button – Menü öffnen/schließen & erweiterte Einstellungen | Minor | ✅ Abgeschlossen |
-| #35 | User Story 26: Code dokumentieren | Minor | ✅ Abgeschlossen |
-| #34 | User Story 25: Logging einbauen | Minor | ✅ Abgeschlossen |
-| #64 | User Story 45: Optimierung des Teilzeitrechners für die Desktop-Version | Minor | ✅ Abgeschlossen |
-| #63 | User Story 44: Optimierte Desktop-Startseite für den Teilzeitrechner | Minor | ✅ Abgeschlossen |
-
-
-| Issue-ID | Titel | Priorität | Status |
-|--------|------|-----------|--------|
-| #37 | User Story 30: Dummy-Daten zum Testen | Trivial | ✅ Abgeschlossen |
-| #48 | User Story 37: Dark Mode für bessere Lesbarkeit | Trivial | ✅ Abgeschlossen |
-
-| Issue-ID | Titel | Priorität | Status |
-|--------|------|-----------|--------|
-| #3 | Mockup erstellen | Operations | ✅ Abgeschlossen |
-| #17 | Projektübersicht im Wiki erstellen | Operations | ✅ Abgeschlossen |
 
 
 
