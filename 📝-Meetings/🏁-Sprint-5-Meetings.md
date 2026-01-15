@@ -21,12 +21,12 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ## :date: Daily Meetings
 
-- [10.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-27.11.2025)
-- [27.11.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-01.12.2025)
-- [01.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-03.12.2025)
-- [03.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-04.12.2025)
-- [04.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-08.12.2025)
-- [08.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-10.12.2025)
+- [27.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-27.11.2025)
+- [01.11.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-01.12.2025)
+- [03.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-03.12.2025)
+- [04.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-04.12.2025)
+- [08.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-08.12.2025)
+- [10.12.2025](/📝-Meetings/🏁-Sprint-5-Meetings/🕐-Daily-Meetings/🗓️-10.12.2025)
 
 ---
 
