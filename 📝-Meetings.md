@@ -21,7 +21,7 @@ Hier findest du die Links zu den einzelnen Sprints und deren Besprechungsnotizen
 > Fokus auf die Vorbereitung und Durchführung von Usability-Tests sowie die Implementierung von Eingabevalidierungen.
 
 ### 🟠 [Sprint 5 – Umsetzung der Usability-Erkenntnisse](/📝-Meetings/🏁-Sprint-5-Meetings)
-> Fokus auf die Umsetzung der Erkenntnisse aus dem Usability-Test.
+> Fokus auf die Umsetzung der Erkenntnisse aus dem Usability-Test und Aufsetzung der Dockerumgebung.
 
 ### 🔴 [Sprint 6 – Mehrsprachigkeit & Deployment (Docker)](/📝-Meetings/🏁-Sprint-6-Meetings)
 > Mehrsprachigkeit ausbauen und Bereitstellung des Rechners über Docker Hub.
