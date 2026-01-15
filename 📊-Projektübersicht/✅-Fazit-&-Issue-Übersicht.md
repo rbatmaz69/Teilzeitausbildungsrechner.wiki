@@ -70,6 +70,12 @@ Der Teilzeitrechner steht damit als **funktionsfähiger Prototyp** zur Verfügun
 | #37 | User Story 30: Dummy-Daten zum Testen | Trivial | ✅ Abgeschlossen |
 | #48 | User Story 37: Dark Mode für bessere Lesbarkeit | Trivial | ✅ Abgeschlossen |
 
+| Issue-ID | Titel | Priorität | Status |
+|--------|------|-----------|--------|
+| #3 | Mockup erstellen | Operations | ✅ Abgeschlossen |
+| #17 | Projektübersicht im Wiki erstellen | Operations | ✅ Abgeschlossen |
+
+
 
 ---
 
