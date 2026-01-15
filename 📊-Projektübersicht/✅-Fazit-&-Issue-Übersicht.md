@@ -113,10 +113,18 @@ Der Teilzeitausbildungsrechner steht damit als **funktionsfähiger Rechner** zur
 
 ### 👨‍💻 @palange
 
-| Issue-ID | Titel | Status |
-|--------|------|--------|
-| #20 | Beispiel: Dokumentation & Inhalte | ✅ Abgeschlossen |
-| #XX | Beispiel: Recherche gesetzliche Grundlagen | ✅ Abgeschlossen |
+| Issue-ID | Titel | Priorität | Status |
+|--------|------|-----------|--------|
+| #24 | User Story 14: Gesetzliche Gültigkeit der Stundenaufteilung prüfen | 🔴 Major | ✅ Abgeschlossen |
+| #58 | User Story 2.3: Kombination mehrerer Verkürzungsgründe mit maximaler Verkürzungsdauer | 🔴 Major | ✅ Abgeschlossen |
+| #22 | User Story 11: Teilzeitrechner mobil bedienen | 🔴 Major | ✅ Abgeschlossen |
+| #13 | User Story 1: Arbeitszeit eingeben | 🔴 Major | ✅ Abgeschlossen |
+| #55 | User Story 2.2: Zentrale „Was ist das?“-Informationsbox & optimierte Verkürzungsgründe | 🔴 Major | ✅ Abgeschlossen |
+| #68 | User Story 47: Rollback-Fixes & Persistenz der Eingabewerte bei Seiten-Refresh | 🔴 Major | ✅ Abgeschlossen |
+| #7 | User Story 6: Einfache Sprache verwenden | 🟡 Minor | ✅ Abgeschlossen |
+| #28 | User Story 18: Schritt-für-Schritt-Struktur | 🟡 Minor | ✅ Abgeschlossen |
+| #36 | User Story 27: Bugfix – Reset-Logik & Bedienbarkeit verbessern | 🟡 Minor | ✅ Abgeschlossen |
+| #8 | User Story 10: PDF-Funktion integrieren & Link-Kopieren-Menü überarbeiten | 🟤 Trivial | ✅ Abgeschlossen |
 
 ---
 
