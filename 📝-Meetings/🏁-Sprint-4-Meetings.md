@@ -32,19 +32,19 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ## :dart: Präsentationsvorbereitung
 
-- [26.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🎯-Präsentationsvorbereitung/📆-26.11.2025)
+- [26.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🎯-Präsentationsvorbereitung/🗓️-26.11.2025)
 
 ---
 
 ## :arrows_counterclockwise: Retrospektive
 
-- [27.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🔁-Retrospektive/📆-27.11.2025)
+- [27.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🔁-Retrospektive/🗓️-27.11.2025)
 
 ---
 
 ## :white_check_mark: Review
 
-- [27.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🧾-Review/📆-27.11.2025)
+- [27.11.2025](/📝-Meetings/🏁-Sprint-4-Meetings/🧾-Review/🗓️-27.11.2025)
 
 ---
 
