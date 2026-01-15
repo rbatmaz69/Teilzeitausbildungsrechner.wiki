@@ -1,6 +1,4 @@
-# 🧮 Teilzeitrechner für Auszubildende
 
----
 
 ## 🔗 Direkt zum Rechner
 
