@@ -55,7 +55,7 @@ In der dritten und letzten Präsentation haben wir den **gesamten Projektverlauf
 - 🔮 Ausblick auf mögliche Weiterentwicklungen  
 
 📎 **Präsentation:**  
-➡️ [Meilenstein_3_Headline_Hackers-1-4.pdf](uploads/707c8c2d902529f793613ba999fa327b/Meilenstein_3_Headline_Hackers-1-4.pdf)
+➡️[Präsentation_Meilenstein_3.pdf](uploads/d0b4a40067904d44d70601f92a6ac0e4/Präsentation_Meilenstein_3.pdf) 
 
 ---
 
