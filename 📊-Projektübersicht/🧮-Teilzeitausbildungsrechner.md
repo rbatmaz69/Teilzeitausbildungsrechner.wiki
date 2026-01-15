@@ -61,6 +61,7 @@ Der Rechner wurde mit Fokus auf **Nutzerfreundlichkeit und Barrierearmut** entwi
 - **Barrierefreiheitsmenü**
 - **Leichte Sprache** für alle unterstützten Sprachen
 - **Mehrsprachige Nutzung** (u. a. Deutsch, Englisch, Türkisch, Ukrainisch, Arabisch, Französisch, Polnisch, Rumänisch, Russisch)
+- **Anpassbare Schriftgröße**
 
 ---
 
