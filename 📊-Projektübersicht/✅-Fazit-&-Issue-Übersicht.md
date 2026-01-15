@@ -21,10 +21,18 @@ Der Teilzeitrechner steht damit als **funktionsfähiger Prototyp** zur Verfügun
 
 ## 👥 Team-Issues (Gemeinsam umgesetzt)
 
-| Issue-ID | Titel | Beteiligte |
-|--------|------|------------|
-| #66 | Gemeinsame Implementierung Kernlogik | Team |
-| #XX | Beispiel: Design-Optimierungen | Team |
+| Issue-ID | Titel | Anmerkung |
+|--------|------|-----------|
+| #1 | Projektauftrag schreiben | Teamarbeit |
+| #2 | Technologien auswählen und dokumentieren | Teamarbeit |
+| #4 | User Stories erstellen | Die User Stories wurden grundsätzlich vom Product Owner erstellt |
+| #11 | Präsentation vorbereiten (16.10.2025) | Teamarbeit |
+| #16 | Erstellung von Personas für Teilzeitberufsausbildung | Teamarbeit |
+| #21 | Projektauftrag überarbeiten | Teamarbeit |
+| #61 | Vorbereitung der Projektpräsentation – 2. Meilenstein (Projektwoche) | Teamarbeit |
+| #62 | Usability Testing – Projektwoche | Teamarbeit |
+| #66 | Vorbereitung der Abschlusspräsentation – 3. Meilenstein (Endpräsentation) | Teamarbeit |
+
 
 ---
 
