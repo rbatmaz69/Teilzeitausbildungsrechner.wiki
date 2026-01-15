@@ -5,7 +5,7 @@ Im Rahmen des Projekts **„Teilzeitrechner für Auszubildende“** konnten **al
 Die definierten Anforderungen wurden vollständig erfüllt und in funktionierende Features überführt.
 
 Durch die strukturierte Arbeitsweise nach Scrum, klare Aufgabenverteilung und enge Zusammenarbeit im Team konnten sowohl **fachliche**, **technische** als auch **gestalterische Ziele** erreicht werden.  
-Der Teilzeitrechner steht damit als **funktionsfähiger Prototyp** zur Verfügung und bildet die gesetzlichen Vorgaben transparent und verständlich ab.
+Der Teilzeitausbildungsrechner steht damit als **funktionsfähiger Rechner** zur Verfügung und bildet die gesetzlichen Vorgaben transparent und verständlich ab.
 
 ---
 
