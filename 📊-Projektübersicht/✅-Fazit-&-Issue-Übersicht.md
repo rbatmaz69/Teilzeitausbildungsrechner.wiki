@@ -21,17 +21,17 @@ Der Teilzeitausbildungsrechner steht damit als **funktionsfähiger Rechner** (Ke
 
 ## 👥 Team-Issues (Gemeinsam umgesetzt)
 
-| Issue-ID | Titel | Anmerkung |
+| Issue-ID | Titel | Status |
 |--------|------|-----------|
-| #1 | Projektauftrag schreiben | Teamarbeit |
-| #2 | Technologien auswählen und dokumentieren | Teamarbeit |
-| #4 | User Stories erstellen | Die User Stories wurden grundsätzlich vom Product Owner erstellt |
-| #11 | Präsentation vorbereiten (16.10.2025) | Teamarbeit |
-| #16 | Erstellung von Personas für Teilzeitberufsausbildung | Teamarbeit |
-| #21 | Projektauftrag überarbeiten | Teamarbeit |
-| #61 | Vorbereitung der Projektpräsentation – 2. Meilenstein (Projektwoche) | Teamarbeit |
-| #62 | Usability Testing – Projektwoche | Teamarbeit |
-| #66 | Vorbereitung der Abschlusspräsentation – 3. Meilenstein (Endpräsentation) | Teamarbeit |
+| #1 | Projektauftrag schreiben | ✅ Abgeschlossen |
+| #2 | Technologien auswählen und dokumentieren | ✅ Abgeschlossen |
+| #4 | User Stories erstellen (Verantwortlicher: Product Owner) | ✅ Abgeschlossen |
+| #11 | Präsentation vorbereiten (16.10.2025) | ✅ Abgeschlossen |
+| #16 | Erstellung von Personas für Teilzeitberufsausbildung | ✅ Abgeschlossen |
+| #21 | Projektauftrag überarbeiten | ✅ Abgeschlossen |
+| #61 | Vorbereitung der Projektpräsentation – 2. Meilenstein (Projektwoche) | ✅ Abgeschlossen |
+| #62 | Usability Testing – Projektwoche | ✅ Abgeschlossen |
+| #66 | Vorbereitung der Abschlusspräsentation – 3. Meilenstein (Endpräsentation) | ✅ Abgeschlossen |
 
 
 ---
