@@ -5,23 +5,20 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ---
 
+## :pushpin: Planning Meetings
+
+- [08.01.2026](/📝-Meetings/🏁-Sprint-8-Meetings/📌-Planning-Meeting/🗓️-08.01.2026)
+
+---
+
 ## :clipboard: Grooming Meetings
 
 ---
 
 ## :date: Daily Meetings
 
----
-
-## :dart: Präsentationsvorbereitung
-
----
-
-## :arrows_counterclockwise: Retrospektive
-
----
-
-## :white_check_mark: Review
+- [08.01.2026](/📝-Meetings/🏁-Sprint-8-Meetings/🕐-Daily-Meetings/🗓️-08.01.2026)
+- [08.01.2026](/📝-Meetings/🏁-Sprint-8-Meetings/🕐-Daily-Meetings/🗓️-12.01.2026)
 
 ---
 
