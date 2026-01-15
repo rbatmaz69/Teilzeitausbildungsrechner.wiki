@@ -74,4 +74,3 @@ Die strukturierte Dokumentation im Wiki ermöglicht eine **nachvollziehbare Übe
 
 ---
 
-> :clock4: _Letzte Aktualisierung:_ {{ "now" | date: "13.01.2026" }}
