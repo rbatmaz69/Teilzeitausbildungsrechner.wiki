@@ -135,7 +135,7 @@ Regelmäßige Meetings gewährleisten Transparenz und Fortschritt:
 - [👥 Personas](./Personas)
 - [:book: Readme](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/blob/89c5a8fc2a5b6063be5c093f7c0cc7f3cb93f4a4/README.md)
 - [🧮 Teilzeitausbildungsrechner](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/wikis/%F0%9F%93%8A-Projekt%C3%BCbersicht/%F0%9F%A7%AE-Teilzeitausbildungsrechner)
--[📊 Usability](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/wikis/%F0%9F%93%8A-Projekt%C3%BCbersicht/%F0%9F%93%8A-Usability-Test)
+- [📊 Usability](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws25/group-04/-/wikis/%F0%9F%93%8A-Projekt%C3%BCbersicht/%F0%9F%93%8A-Usability-Test)
 
 
 ---
