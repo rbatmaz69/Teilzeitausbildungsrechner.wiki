@@ -67,7 +67,7 @@ Der Rechner wurde mit Fokus auf **Nutzerfreundlichkeit und Barrierearmut** entwi
 
 ## 🎯 Zielgruppen
 
-Der Teilzeitrechner richtet sich an:
+Der Teilzeitausbildungsrechner richtet sich an:
 
 - Auszubildende in Teilzeit oder mit Interesse an Teilzeitmodellen
 - Ausbildungsbetriebe
