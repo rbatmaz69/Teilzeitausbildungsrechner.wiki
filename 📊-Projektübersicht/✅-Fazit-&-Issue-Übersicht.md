@@ -33,9 +33,9 @@ Der Teilzeitrechner steht damit als **funktionsfähiger Prototyp** zur Verfügun
 
 | Issue-ID | Titel | Status |
 |--------|------|--------|
-| #64 | Beispiel: Rechner-Logik implementieren | ✅ Abgeschlossen |
-| #48 | Beispiel: Mehrsprachigkeit integrieren | ✅ Abgeschlossen |
-| #65 | Beispiel: Barrierefreiheitsmenü | ✅ Abgeschlossen |
+| #19 | Laufendes Wiki-Update für Meetings | ✅ Abgeschlossen |
+| #40 | Meeting-Zeitleiste / Time Stamp | ✅ Abgeschlossen |
+| #41 | Laufendes Wiki-Update zur Optik und Struktur | ✅ Abgeschlossen |
 
 ---
 
