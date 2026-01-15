@@ -12,25 +12,25 @@ Hier findest du die Links zu den einzelnen Sprints und deren Besprechungsnotizen
 > Kick-off, Teamaufstellung, Zieldefinition, erste Planungen und Aufbau des Wikis.
 
 ### 🟡 [Sprint 2 – Design & Struktur](/Meetings/Sprint-2-Meetings)
-> Fokus auf UI/UX-Design und Berechnungslogik des Teilzeitrechners.
+> Fokus auf Frontendentwicklung, Berechnungslogik des Teilzeitrechners und Testimplementierung für das Backend.
 
 ### 🔵 [Sprint 3 – Implementierung Kernfunktionen](/📝-Meetings/🏁-Sprint-3-Meetings)
-> Umsetzung der Eingabe und Ausgabe, Eingabevalidierung und erste Frontend-Features.
+> Sprachumstellung von Deutsch auf Englisch und Verbindung von Frontend mit Backend.
 
 ### 🟣 [Sprint 4 – Tests, CI/CD & Stabilisierung](/📝-Meetings/🏁-Sprint-4-Meetings)
-> Einführung von Tests, CI/CD-Pipeline, technische Absicherung und Bugfixing.
+> Fokus auf  die Vorbereitung und Durchführung vom Usability-Tests, als auch die Implementierung von Eingabevalidierungen.
 
 ### 🟠 [Sprint 5 – Usability-Tests & UX-Optimierung](/📝-Meetings/🏁-Sprint-5-Meetings)
-> Durchführung von Usability-Tests, Auswertung der Ergebnisse und UX-Verbesserungen.
+>  Fokus auf die Umsetzung der Erkenntnisse aus dem Usability-Test.
 
 ### 🔴 [Sprint 6 – Barrierefreiheit & Erweiterungen](/📝-Meetings/🏁-Sprint-6-Meetings)
-> Fokus auf Accessibility, Mehrsprachigkeit, UI-Feinschliff und zusätzliche Features.
+> Mehrsprachigkeit ausbauen und Bereitstellung des Rechners über Dockerhub.
 
 ### 🟤 [Sprint 7 – Feinschliff & Präsentationsvorbereitung](/📝-Meetings/🏁-Sprint-7-Meetings)
-> Finaler Review, Retrospektive, Abschlusspräsentation und Docker-Deployment.
+> Finaler Review, Retrospektive, Abschlusspräsentation und Bugfixes und Umsetzung eines Barrierefreiheitsbuttons.
 
 ### ⚫ [Sprint 8 – Projektabschluss & Abgabe](/📝-Meetings/🏁-Sprint-8-Meetings)
-> Bugfixes, letzte Optimierungen, und Projektabgabe.
+> Sprachen um Arabisch und erweitern, Bugfixes, letzte Optimierungen, und Projektabgabe.
 
 ---
 
