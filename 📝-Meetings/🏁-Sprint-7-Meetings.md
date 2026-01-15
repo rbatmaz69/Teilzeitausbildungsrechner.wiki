@@ -11,10 +11,6 @@ Klicke auf das Datum, um direkt zur jeweiligen Meeting-Seite zu gelangen.
 
 ---
 
-## :clipboard: Grooming Meetings
-
----
-
 ## :date: Daily Meetings
 
 - [05.01.2026](/📝-Meetings/🏁-Sprint-7-Meetings/🕐-Daily-Meetings/🗓️-05.01.2026)
