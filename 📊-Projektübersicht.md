@@ -136,5 +136,3 @@ Regelmäßige Meetings gewährleisten Transparenz und Fortschritt:
 
 
 ---
-
-> :clock4: _Letzte Aktualisierung:_ {{ "now" | date: "13.10.2025" }}
